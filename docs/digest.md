@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-28**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-29**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,17 +9,16 @@
 | :-- | --: |
 | 收录论文（全量库） | 2,221 |
 | 文档内可浏览条目 | 2,229 |
-| 近 7 天新发布 | 25 |
+| 近 7 天新发布 | 23 |
 | 跟踪仓库 | 86 |
-| 跟踪仓库总 star | 234,663 |
+| 跟踪仓库总 star | 234,778 |
 
-## 🔢 Image & Video Tokenizers · 近 7 天新发布 5 篇
+## 🔢 Image & Video Tokenizers · 近 7 天新发布 4 篇
 
 - [DeltaRAE: Derivative Tokenization for Long Video Generation](https://arxiv.org/abs/2611.33886) · `2026-11-25` · score 3.0
 - [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) · `2026-11-25` · score 3.0
 - [BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling](https://arxiv.org/abs/2611.29395) · `2026-11-22` · score 9.0
 - [PrimiTok: Learning to Diversify and Allocate Primitives for Visual Tokenization](https://arxiv.org/abs/2611.29311) · `2026-11-22` · score 4.5
-- [AdapToC: A Unified Framework for Multi-Task Visual Token Communication](https://arxiv.org/abs/2611.28775) · `2026-11-21` · score 6.0
 
 ## 🖼️ Unified Understanding + Generation · 近 7 天新发布 7 篇
 
@@ -35,7 +34,7 @@
 
 _本周没有新发布的命中论文，赛道可能进入平台期，或关键词需要补充。_
 
-## 🎙️ Omni Models · 近 7 天新发布 8 篇
+## 🎙️ Omni Models · 近 7 天新发布 7 篇
 
 - [AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos](https://arxiv.org/abs/2611.34347) · `2026-11-25` · score 4.0
 - [Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many](https://arxiv.org/abs/2611.34657) · `2026-11-25` · score 3.0
@@ -44,7 +43,6 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 - [UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction](https://arxiv.org/abs/2611.30157) · `2026-11-23` · score 6.5
 - [MusicListenBench: Can Audio LLMs Hear the Difference Yet?](https://arxiv.org/abs/2611.29375) · `2026-11-22` · score 4.0
 - [How Reliable is AI-Generated Audio Description? A Multilingual Expert Evaluation](https://arxiv.org/abs/2611.29658) · `2026-11-22` · score 4.0
-- [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) · `2026-11-21` · score 4.5
 
 ## 🧠 Pretraining Foundations · 近 7 天新发布 5 篇
 
@@ -58,13 +56,13 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,000 | +119 | — | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,189 | +52 | — | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,605 | +48 | — | omni |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,055 | +48 | — | omni |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,795 | +40 | — | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,677 | +37 | — | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,209 | +35 | — | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,270 | +31 | — | pretraining |
-| [**NVlabs/Eagle**](https://github.com/NVlabs/Eagle) | 3,873 | +13 | — | pretraining |
-| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 604 | +9 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,012 | +117 | — | omni |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,088 | +78 | — | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,189 | +50 | — | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,607 | +41 | — | omni |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,799 | +37 | — | omni |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,676 | +35 | — | pretraining |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,210 | +32 | — | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,272 | +30 | — | pretraining |
+| [**NVlabs/Eagle**](https://github.com/NVlabs/Eagle) | 3,874 | +13 | — | pretraining |
+| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 606 | +10 | — | unified-ug |
