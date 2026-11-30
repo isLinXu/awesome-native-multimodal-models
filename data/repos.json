@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:02:39Z",
+  "updated": "2026-11-30T10:11:04Z",
   "repos": {
     "baaivision/Emu3": {
       "full_name": "baaivision/Emu3",
@@ -16,7 +16,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -113,9 +113,13 @@
         {
           "date": "2026-11-29",
           "stars": 2457
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2457
         }
       ],
-      "delta_7d": 3,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 3.09,
       "is_new": false
@@ -124,7 +128,7 @@
       "full_name": "deepseek-ai/Janus",
       "url": "https://github.com/deepseek-ai/Janus",
       "description": "Janus-Series: Unified Multimodal Understanding and Generation Models",
-      "stars": 17777,
+      "stars": 17774,
       "forks": 2229,
       "language": "Python",
       "topics": [
@@ -142,7 +146,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -239,18 +243,22 @@
         {
           "date": "2026-11-29",
           "stars": 17777
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 17774
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": -2,
       "delta_30d": null,
-      "velocity": 23.03,
+      "velocity": 22.99,
       "is_new": false
     },
     "showlab/Show-o": {
       "full_name": "showlab/Show-o",
       "url": "https://github.com/showlab/Show-o",
       "description": "[ICLR & NeurIPS 2025] Repository for Show-o series, One Single Transformer to Unify Multimodal Understanding and Generation.",
-      "stars": 1988,
+      "stars": 1987,
       "forks": 95,
       "language": "Python",
       "topics": [
@@ -265,7 +273,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -362,9 +370,13 @@
         {
           "date": "2026-11-29",
           "stars": 1988
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1987
         }
       ],
-      "delta_7d": 0,
+      "delta_7d": -1,
       "delta_30d": null,
       "velocity": 2.36,
       "is_new": false
@@ -373,7 +385,7 @@
       "full_name": "ByteDance-Seed/Bagel",
       "url": "https://github.com/ByteDance-Seed/Bagel",
       "description": "Open-source unified multimodal model",
-      "stars": 6228,
+      "stars": 6230,
       "forks": 540,
       "language": "Python",
       "topics": [],
@@ -384,7 +396,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -481,11 +493,15 @@
         {
           "date": "2026-11-29",
           "stars": 6228
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 6230
         }
       ],
-      "delta_7d": 5,
+      "delta_7d": 8,
       "delta_30d": null,
-      "velocity": 10.54,
+      "velocity": 10.52,
       "is_new": false
     },
     "FoundationVision/Liquid": {
@@ -513,7 +529,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -610,9 +626,13 @@
         {
           "date": "2026-11-29",
           "stars": 643
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 643
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.9,
       "is_new": false
@@ -622,7 +642,7 @@
       "url": "https://github.com/Gen-Verse/MMaDA",
       "description": "MMaDA - Open-Sourced Multimodal Large Diffusion Language Models (dLLMs with block diffusion, mixed-CoT, unified RL)",
       "stars": 1678,
-      "forks": 90,
+      "forks": 89,
       "language": "Python",
       "topics": [
         "diffusion-models",
@@ -636,7 +656,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -732,6 +752,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 1678
+        },
+        {
+          "date": "2026-11-30",
           "stars": 1678
         }
       ],
@@ -755,7 +779,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -852,11 +876,15 @@
         {
           "date": "2026-11-29",
           "stars": 4119
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4119
         }
       ],
       "delta_7d": -2,
       "delta_30d": null,
-      "velocity": 7.61,
+      "velocity": 7.6,
       "is_new": false
     },
     "bytedance/1d-tokenizer": {
@@ -864,7 +892,7 @@
       "url": "https://github.com/bytedance/1d-tokenizer",
       "description": "This repo contains the code for 1D tokenizer and generator",
       "stars": 1180,
-      "forks": 71,
+      "forks": 70,
       "language": "Jupyter Notebook",
       "topics": [
         "research"
@@ -876,7 +904,7 @@
         "tokenizers"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -973,6 +1001,10 @@
         {
           "date": "2026-11-29",
           "stars": 1180
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1180
         }
       ],
       "delta_7d": 2,
@@ -1008,7 +1040,7 @@
         "tokenizers"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1105,11 +1137,15 @@
         {
           "date": "2026-11-29",
           "stars": 8775
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8775
         }
       ],
-      "delta_7d": 5,
+      "delta_7d": 4,
       "delta_30d": null,
-      "velocity": 9.03,
+      "velocity": 9.02,
       "is_new": false
     },
     "FoundationVision/LlamaGen": {
@@ -1135,7 +1171,7 @@
         "tokenizers"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1232,9 +1268,13 @@
         {
           "date": "2026-11-29",
           "stars": 1973
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1973
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 2.17,
       "is_new": false
@@ -1243,8 +1283,8 @@
       "full_name": "CompVis/taming-transformers",
       "url": "https://github.com/CompVis/taming-transformers",
       "description": "Taming Transformers for High-Resolution Image Synthesis",
-      "stars": 6534,
-      "forks": 1209,
+      "stars": 6535,
+      "forks": 1208,
       "language": "Jupyter Notebook",
       "topics": [],
       "pushed_at": "2024-07-30",
@@ -1254,7 +1294,7 @@
         "tokenizers"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1351,9 +1391,13 @@
         {
           "date": "2026-11-29",
           "stars": 6534
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 6535
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 3.01,
       "is_new": false
@@ -1373,7 +1417,7 @@
         "tokenizers"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1470,6 +1514,10 @@
         {
           "date": "2026-11-29",
           "stars": 97
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 97
         }
       ],
       "delta_7d": 0,
@@ -1503,7 +1551,7 @@
         "any-to-any"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1600,6 +1648,10 @@
         {
           "date": "2026-11-29",
           "stars": 3630
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3630
         }
       ],
       "delta_7d": -1,
@@ -1630,7 +1682,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1727,6 +1779,10 @@
         {
           "date": "2026-11-29",
           "stars": 889
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 889
         }
       ],
       "delta_7d": 0,
@@ -1738,7 +1794,7 @@
       "full_name": "QwenLM/Qwen3-Omni",
       "url": "https://github.com/QwenLM/Qwen3-Omni",
       "description": "Qwen3-omni is a natively end-to-end, omni-modal LLM developed by the Qwen team at Alibaba Cloud, capable of understanding text, audio, images, and video, as well as generating speech in real time.",
-      "stars": 4123,
+      "stars": 4125,
       "forks": 324,
       "language": "Jupyter Notebook",
       "topics": [],
@@ -1749,7 +1805,7 @@
         "any-to-any"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1846,11 +1902,15 @@
         {
           "date": "2026-11-29",
           "stars": 4123
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4125
         }
       ],
       "delta_7d": 4,
       "delta_30d": null,
-      "velocity": 9.5,
+      "velocity": 9.48,
       "is_new": false
     },
     "QwenLM/Qwen2.5-Omni": {
@@ -1868,7 +1928,7 @@
         "omni"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -1965,18 +2025,22 @@
         {
           "date": "2026-11-29",
           "stars": 4100
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4100
         }
       ],
-      "delta_7d": 3,
+      "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 6.65,
+      "velocity": 6.63,
       "is_new": false
     },
     "OpenBMB/MiniCPM-V": {
       "full_name": "OpenBMB/MiniCPM-V",
       "url": "https://github.com/OpenBMB/MiniCPM-V",
       "description": "See, hear, and interact on your local devices.",
-      "stars": 27210,
+      "stars": 27217,
       "forks": 2135,
       "language": "Python",
       "topics": [
@@ -1992,7 +2056,7 @@
         "omni"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -2089,18 +2153,22 @@
         {
           "date": "2026-11-29",
           "stars": 27210
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 27217
         }
       ],
-      "delta_7d": 32,
+      "delta_7d": 35,
       "delta_30d": null,
-      "velocity": 26.29,
+      "velocity": 26.27,
       "is_new": false
     },
     "VITA-MLLM/VITA": {
       "full_name": "VITA-MLLM/VITA",
       "url": "https://github.com/VITA-MLLM/VITA",
       "description": "✨✨[NeurIPS 2025] VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction",
-      "stars": 2540,
+      "stars": 2541,
       "forks": 183,
       "language": "Python",
       "topics": [
@@ -2117,7 +2185,7 @@
         "omni"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -2214,9 +2282,13 @@
         {
           "date": "2026-11-29",
           "stars": 2540
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2541
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 3.02,
       "is_new": false
@@ -2226,7 +2298,7 @@
       "url": "https://github.com/OpenGVLab/InternVL",
       "description": "[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o.  接近GPT-4o表现的开源多模态对话模型",
       "stars": 10173,
-      "forks": 794,
+      "forks": 793,
       "language": "Python",
       "topics": [
         "gpt",
@@ -2249,7 +2321,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -2346,19 +2418,23 @@
         {
           "date": "2026-11-29",
           "stars": 10173
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 10173
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 9.22,
+      "velocity": 9.21,
       "is_new": false
     },
     "QwenLM/Qwen3-VL": {
       "full_name": "QwenLM/Qwen3-VL",
       "url": "https://github.com/QwenLM/Qwen3-VL",
       "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
-      "stars": 20272,
-      "forks": 1910,
+      "stars": 20277,
+      "forks": 1909,
       "language": "Jupyter Notebook",
       "topics": [],
       "pushed_at": "2026-01-30",
@@ -2368,7 +2444,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -2465,19 +2541,23 @@
         {
           "date": "2026-11-29",
           "stars": 20272
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 20277
         }
       ],
-      "delta_7d": 30,
+      "delta_7d": 32,
       "delta_30d": null,
-      "velocity": 24.66,
+      "velocity": 24.64,
       "is_new": false
     },
     "openai/CLIP": {
       "full_name": "openai/CLIP",
       "url": "https://github.com/openai/CLIP",
       "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
-      "stars": 34676,
-      "forks": 4067,
+      "stars": 34680,
+      "forks": 4068,
       "language": "Jupyter Notebook",
       "topics": [
         "deep-learning",
@@ -2490,7 +2570,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-06",
@@ -2587,18 +2667,22 @@
         {
           "date": "2026-11-29",
           "stars": 34676
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 34680
         }
       ],
-      "delta_7d": 35,
+      "delta_7d": 33,
       "delta_30d": null,
-      "velocity": 15.95,
+      "velocity": 15.94,
       "is_new": false
     },
     "jd-opensource/JoyAI-Image": {
       "full_name": "jd-opensource/JoyAI-Image",
       "url": "https://github.com/jd-opensource/JoyAI-Image",
       "description": "JoyAI-Image is the unified multimodal foundation model for image understanding, text-to-image generation, and instruction-guided image editing.",
-      "stars": 2243,
+      "stars": 2246,
       "forks": 175,
       "language": "Python",
       "topics": [],
@@ -2609,7 +2693,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -2702,18 +2786,22 @@
         {
           "date": "2026-11-29",
           "stars": 2243
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2246
         }
       ],
-      "delta_7d": -1,
+      "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 9.23,
+      "velocity": 9.2,
       "is_new": false
     },
     "bytedance/Lance": {
       "full_name": "bytedance/Lance",
       "url": "https://github.com/bytedance/Lance",
       "description": "A 3B-active-parameter native unified multimodal model for image and video understanding, generation, and editing.",
-      "stars": 1372,
+      "stars": 1373,
       "forks": 91,
       "language": "Python",
       "topics": [
@@ -2731,7 +2819,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -2824,18 +2912,22 @@
         {
           "date": "2026-11-29",
           "stars": 1372
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1373
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 6.93,
+      "velocity": 6.9,
       "is_new": false
     },
     "Tencent-Hunyuan/UniRL": {
       "full_name": "Tencent-Hunyuan/UniRL",
       "url": "https://github.com/Tencent-Hunyuan/UniRL",
       "description": "UniRL is a Framework for Unified Multimodal Model Reinforcement Learning",
-      "stars": 1057,
+      "stars": 1058,
       "forks": 117,
       "language": "Python",
       "topics": [
@@ -2851,7 +2943,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -2944,11 +3036,15 @@
         {
           "date": "2026-11-29",
           "stars": 1057
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1058
         }
       ],
       "delta_7d": 6,
       "delta_30d": null,
-      "velocity": 6.07,
+      "velocity": 6.05,
       "is_new": false
     },
     "EvolvingLMMs-Lab/lmms-engine": {
@@ -2972,7 +3068,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3065,6 +3161,10 @@
         {
           "date": "2026-11-29",
           "stars": 835
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 835
         }
       ],
       "delta_7d": 0,
@@ -3076,7 +3176,7 @@
       "full_name": "OpenSenseNova/SenseNova-Vision",
       "url": "https://github.com/OpenSenseNova/SenseNova-Vision",
       "description": "Vision as Unified Multimodal Generation",
-      "stars": 735,
+      "stars": 736,
       "forks": 43,
       "language": "Python",
       "topics": [
@@ -3091,7 +3191,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3184,11 +3284,15 @@
         {
           "date": "2026-11-29",
           "stars": 735
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 736
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 4.8,
+      "velocity": 4.78,
       "is_new": false
     },
     "deepgenteam/deepgen": {
@@ -3206,7 +3310,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3299,18 +3403,22 @@
         {
           "date": "2026-11-29",
           "stars": 585
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 585
         }
       ],
       "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 2.02,
+      "velocity": 2.01,
       "is_new": false
     },
     "AIFrontierLab/TorchUMM": {
       "full_name": "AIFrontierLab/TorchUMM",
       "url": "https://github.com/AIFrontierLab/TorchUMM",
       "description": "A unified multimodal model toolkit (NeurIPS'26)",
-      "stars": 606,
+      "stars": 609,
       "forks": 115,
       "language": "Python",
       "topics": [],
@@ -3321,7 +3429,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3414,11 +3522,15 @@
         {
           "date": "2026-11-29",
           "stars": 606
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 609
         }
       ],
-      "delta_7d": 10,
+      "delta_7d": 13,
       "delta_30d": null,
-      "velocity": 2.52,
+      "velocity": 2.53,
       "is_new": false
     },
     "KangLiao929/Puffin": {
@@ -3436,7 +3548,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3529,6 +3641,10 @@
         {
           "date": "2026-11-29",
           "stars": 522
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 522
         }
       ],
       "delta_7d": 3,
@@ -3540,7 +3656,7 @@
       "full_name": "Tencent-Hunyuan/Hunyuan3D-Buffalo1.0",
       "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-Buffalo1.0",
       "description": "[Tech Report] A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing",
-      "stars": 266,
+      "stars": 270,
       "forks": 11,
       "language": "",
       "topics": [],
@@ -3551,7 +3667,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3644,11 +3760,15 @@
         {
           "date": "2026-11-29",
           "stars": 266
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 270
         }
       ],
-      "delta_7d": 3,
+      "delta_7d": 7,
       "delta_30d": null,
-      "velocity": 2.2,
+      "velocity": 2.21,
       "is_new": false
     },
     "houyuanchen111/UniVidX": {
@@ -3705,7 +3825,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3798,11 +3918,15 @@
         {
           "date": "2026-11-29",
           "stars": 200
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 200
         }
       ],
       "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 3.85,
+      "velocity": 3.77,
       "is_new": true
     },
     "ForestsKing/ChatTime": {
@@ -3861,7 +3985,7 @@
       "full_name": "czvvd/PartLLM",
       "url": "https://github.com/czvvd/PartLLM",
       "description": "[SIGGRAPH Asia 2026 (TOG)] PartLLM: A Unified Multimodal Foundation for 3D Part Segmentation",
-      "stars": 165,
+      "stars": 166,
       "forks": 13,
       "language": "Python",
       "topics": [],
@@ -3872,7 +3996,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -3965,11 +4089,15 @@
         {
           "date": "2026-11-29",
           "stars": 165
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 166
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 1.92,
+      "velocity": 1.91,
       "is_new": true
     },
     "hustvl/OmniMamba": {
@@ -3987,7 +4115,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4079,6 +4207,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 126
+        },
+        {
+          "date": "2026-11-30",
           "stars": 126
         }
       ],
@@ -4102,7 +4234,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4194,6 +4326,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 102
+        },
+        {
+          "date": "2026-11-30",
           "stars": 102
         }
       ],
@@ -4217,7 +4353,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4309,6 +4445,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 80
+        },
+        {
+          "date": "2026-11-30",
           "stars": 80
         }
       ],
@@ -4332,7 +4472,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4425,11 +4565,15 @@
         {
           "date": "2026-11-29",
           "stars": 763
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 763
         }
       ],
       "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 3.45,
+      "velocity": 3.44,
       "is_new": false
     },
     "neverbiasu/ComfyUI-BAGEL": {
@@ -4452,7 +4596,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4545,6 +4689,10 @@
         {
           "date": "2026-11-29",
           "stars": 187
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 187
         }
       ],
       "delta_7d": 0,
@@ -4560,14 +4708,14 @@
       "forks": 47,
       "language": "Jupyter Notebook",
       "topics": [],
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-30",
       "created_at": "2025-04-20",
       "archived": false,
       "categories": [
         "any-to-any"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4660,9 +4808,13 @@
         {
           "date": "2026-11-29",
           "stars": 339
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 339
         }
       ],
-      "delta_7d": 5,
+      "delta_7d": 4,
       "delta_30d": null,
       "velocity": 0.58,
       "is_new": false
@@ -4700,7 +4852,7 @@
         "any-to-any"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -4793,9 +4945,13 @@
         {
           "date": "2026-11-29",
           "stars": 265
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 265
         }
       ],
-      "delta_7d": 0,
+      "delta_7d": -1,
       "delta_30d": null,
       "velocity": 0.15,
       "is_new": false
@@ -4913,7 +5069,7 @@
           "stars": 240
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.49,
       "is_new": false
@@ -4940,14 +5096,14 @@
         "vision-language-models",
         "world-models"
       ],
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-11-30",
       "created_at": "2026-02-22",
       "archived": false,
       "categories": [
         "any-to-any"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5040,6 +5196,10 @@
         {
           "date": "2026-11-29",
           "stars": 117
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 117
         }
       ],
       "delta_7d": 0,
@@ -5051,7 +5211,7 @@
       "full_name": "liyanlin06/UniM",
       "url": "https://github.com/liyanlin06/UniM",
       "description": "[CVPR 2026] Official repo of \"UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark\"",
-      "stars": 113,
+      "stars": 114,
       "forks": 9,
       "language": "Python",
       "topics": [
@@ -5068,7 +5228,7 @@
         "any-to-any"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5161,9 +5321,13 @@
         {
           "date": "2026-11-29",
           "stars": 113
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 114
         }
       ],
-      "delta_7d": 0,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.5,
       "is_new": false
@@ -5172,8 +5336,8 @@
       "full_name": "modelscope/ms-swift",
       "url": "https://github.com/modelscope/ms-swift",
       "description": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
-      "stars": 16189,
-      "forks": 1841,
+      "stars": 16193,
+      "forks": 1843,
       "language": "Python",
       "topics": [
         "deepseek",
@@ -5196,14 +5360,14 @@
         "reranker",
         "sft"
       ],
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "created_at": "2023-08-01",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5296,9 +5460,13 @@
         {
           "date": "2026-11-29",
           "stars": 16189
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 16193
         }
       ],
-      "delta_7d": 50,
+      "delta_7d": 46,
       "delta_30d": null,
       "velocity": 13.31,
       "is_new": false
@@ -5307,8 +5475,8 @@
       "full_name": "vllm-project/vllm-omni",
       "url": "https://github.com/vllm-project/vllm-omni",
       "description": "A framework for efficient model inference with omni-modality models",
-      "stars": 8012,
-      "forks": 2230,
+      "stars": 8031,
+      "forks": 2241,
       "language": "Python",
       "topics": [
         "audio-generation",
@@ -5322,14 +5490,14 @@
         "video-generation",
         "world-model"
       ],
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-11-30",
       "created_at": "2025-09-11",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5422,9 +5590,13 @@
         {
           "date": "2026-11-29",
           "stars": 8012
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8031
         }
       ],
-      "delta_7d": 117,
+      "delta_7d": 116,
       "delta_30d": null,
       "velocity": 18.05,
       "is_new": false
@@ -5433,8 +5605,8 @@
       "full_name": "verl-project/verl-omni",
       "url": "https://github.com/verl-project/verl-omni",
       "description": "Multimodal RL training framework for diffusion & omni models",
-      "stars": 1607,
-      "forks": 358,
+      "stars": 1613,
+      "forks": 361,
       "language": "Python",
       "topics": [
         "diffusion-models",
@@ -5447,14 +5619,14 @@
         "rlhf",
         "vllm"
       ],
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "created_at": "2026-04-21",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5547,19 +5719,23 @@
         {
           "date": "2026-11-29",
           "stars": 1607
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1613
         }
       ],
-      "delta_7d": 41,
+      "delta_7d": 35,
       "delta_30d": null,
-      "velocity": 7.24,
+      "velocity": 7.23,
       "is_new": false
     },
     "redai-studio/Relax": {
       "full_name": "redai-studio/Relax",
       "url": "https://github.com/redai-studio/Relax",
       "description": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
-      "stars": 682,
-      "forks": 214,
+      "stars": 683,
+      "forks": 215,
       "language": "Python",
       "topics": [
         "agentic-rl",
@@ -5572,14 +5748,14 @@
         "reinforcement-learning",
         "rlhf"
       ],
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-11-30",
       "created_at": "2026-04-13",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5672,11 +5848,15 @@
         {
           "date": "2026-11-29",
           "stars": 682
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 683
         }
       ],
       "delta_7d": 4,
       "delta_30d": null,
-      "velocity": 2.97,
+      "velocity": 2.96,
       "is_new": false
     },
     "JIA-Lab-research/MGM-Omni": {
@@ -5700,7 +5880,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5792,6 +5972,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 202
+        },
+        {
+          "date": "2026-11-30",
           "stars": 202
         }
       ],
@@ -5825,14 +6009,14 @@
         "qwen3-vl",
         "transformers"
       ],
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-30",
       "created_at": "2026-03-16",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -5924,6 +6108,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 108
+        },
+        {
+          "date": "2026-11-30",
           "stars": 108
         }
       ],
@@ -5952,7 +6140,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6045,11 +6233,15 @@
         {
           "date": "2026-11-29",
           "stars": 96
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 96
         }
       ],
       "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 1.01,
+      "velocity": 1.0,
       "is_new": true
     },
     "HarryHsing/OmniAgent": {
@@ -6084,7 +6276,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6176,6 +6368,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 91
+        },
+        {
+          "date": "2026-11-30",
           "stars": 91
         }
       ],
@@ -6303,22 +6499,22 @@
       "full_name": "OpenBMB/MiniCPM-OCR",
       "url": "https://github.com/OpenBMB/MiniCPM-OCR",
       "description": "Fast, accurate OCR with correctness assessment.",
-      "stars": 1088,
-      "forks": 85,
+      "stars": 1102,
+      "forks": 86,
       "language": "TypeScript",
       "topics": [
         "image2text",
         "minicpm-v",
         "ocr"
       ],
-      "pushed_at": "2026-11-19",
+      "pushed_at": "2026-11-30",
       "created_at": "2026-10-27",
       "archived": false,
       "categories": [
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6411,19 +6607,23 @@
         {
           "date": "2026-11-29",
           "stars": 1088
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1102
         }
       ],
-      "delta_7d": 78,
+      "delta_7d": 81,
       "delta_30d": null,
-      "velocity": 32.97,
+      "velocity": 32.41,
       "is_new": true
     },
     "OpenSQZ/MiniCPM-V-CookBook": {
       "full_name": "OpenSQZ/MiniCPM-V-CookBook",
       "url": "https://github.com/OpenSQZ/MiniCPM-V-CookBook",
       "description": "Cook up amazing AI applications effortlessly with MiniCPM / MiniCPM-V / MiniCPM-o",
-      "stars": 675,
-      "forks": 89,
+      "stars": 676,
+      "forks": 88,
       "language": "Python",
       "topics": [
         "minicpm",
@@ -6437,7 +6637,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6530,9 +6730,13 @@
         {
           "date": "2026-11-29",
           "stars": 675
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 676
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 1.36,
       "is_new": false
@@ -6542,7 +6746,7 @@
       "url": "https://github.com/lucasjinreal/Crane",
       "description": "A Pure Rust based LLM, VLM, VLA, TTS, OCR Inference Engine, powering by Candle & Rust. Alternate to your llama.cpp but much more simpler and cleaner..",
       "stars": 539,
-      "forks": 63,
+      "forks": 64,
       "language": "Rust",
       "topics": [
         "audio8-tts",
@@ -6570,7 +6774,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6663,9 +6867,13 @@
         {
           "date": "2026-11-29",
           "stars": 539
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 539
         }
       ],
-      "delta_7d": 5,
+      "delta_7d": 4,
       "delta_30d": null,
       "velocity": 0.87,
       "is_new": false
@@ -6685,7 +6893,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6778,19 +6986,23 @@
         {
           "date": "2026-11-29",
           "stars": 438
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 438
         }
       ],
-      "delta_7d": 3,
+      "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 1.53,
+      "velocity": 1.52,
       "is_new": false
     },
     "jingyaogong/minimind-o": {
       "full_name": "jingyaogong/minimind-o",
       "url": "https://github.com/jingyaogong/minimind-o",
       "description": "🎙️ A 0.1B Omni model trained from scratch, capable of listening, speaking, and seeing!",
-      "stars": 2799,
-      "forks": 359,
+      "stars": 2805,
+      "forks": 360,
       "language": "Python",
       "topics": [
         "artificial-intelligence",
@@ -6804,7 +7016,7 @@
         "omni"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -6897,18 +7109,22 @@
         {
           "date": "2026-11-29",
           "stars": 2799
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2805
         }
       ],
-      "delta_7d": 37,
+      "delta_7d": 38,
       "delta_30d": null,
-      "velocity": 13.2,
+      "velocity": 13.17,
       "is_new": false
     },
     "NVlabs/Eagle": {
       "full_name": "NVlabs/Eagle",
       "url": "https://github.com/NVlabs/Eagle",
       "description": "Eagle: Frontier Vision-Language Models with Data-Centric Strategies",
-      "stars": 3874,
+      "stars": 3875,
       "forks": 373,
       "language": "Python",
       "topics": [
@@ -6933,7 +7149,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7026,11 +7242,15 @@
         {
           "date": "2026-11-29",
           "stars": 3874
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3875
         }
       ],
-      "delta_7d": 13,
+      "delta_7d": 12,
       "delta_30d": null,
-      "velocity": 4.38,
+      "velocity": 4.37,
       "is_new": false
     },
     "jingyi0000/VLM_survey": {
@@ -7038,7 +7258,7 @@
       "url": "https://github.com/jingyi0000/VLM_survey",
       "description": "Collection of AWESOME vision-language models for vision tasks",
       "stars": 3132,
-      "forks": 238,
+      "forks": 237,
       "language": "",
       "topics": [
         "clip",
@@ -7057,7 +7277,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7150,9 +7370,13 @@
         {
           "date": "2026-11-29",
           "stars": 3132
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3132
         }
       ],
-      "delta_7d": 0,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 2.34,
       "is_new": false
@@ -7162,7 +7386,7 @@
       "url": "https://github.com/ZJU4HealthCare/HealthGPT",
       "description": "【ICML 2025 Spotlight】 Official Repo for Paper ‘’HealthGPT : A Medical Large Vision-Language Model for Unifying Comprehension and Generation via Heterogeneous Knowledge Adaptation‘’",
       "stars": 1674,
-      "forks": 242,
+      "forks": 241,
       "language": "Python",
       "topics": [],
       "pushed_at": "2026-07-31",
@@ -7172,7 +7396,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7265,11 +7489,15 @@
         {
           "date": "2026-11-29",
           "stars": 1674
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1674
         }
       ],
       "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 2.58,
+      "velocity": 2.57,
       "is_new": false
     },
     "emcf/thepipe": {
@@ -7300,7 +7528,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7393,6 +7621,10 @@
         {
           "date": "2026-11-29",
           "stars": 1529
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1529
         }
       ],
       "delta_7d": 0,
@@ -7436,7 +7668,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7529,11 +7761,15 @@
         {
           "date": "2026-11-29",
           "stars": 1370
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1370
         }
       ],
       "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 1.35,
+      "velocity": 1.34,
       "is_new": false
     },
     "EvolvingLMMs-Lab/NEO": {
@@ -7541,7 +7777,7 @@
       "url": "https://github.com/EvolvingLMMs-Lab/NEO",
       "description": "NEO Series: Native Vision-Language Models from First Principles",
       "stars": 933,
-      "forks": 33,
+      "forks": 32,
       "language": "Python",
       "topics": [
         "agi",
@@ -7560,7 +7796,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7653,6 +7889,10 @@
         {
           "date": "2026-11-29",
           "stars": 933
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 933
         }
       ],
       "delta_7d": 2,
@@ -7683,7 +7923,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7776,6 +8016,10 @@
         {
           "date": "2026-11-29",
           "stars": 802
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 802
         }
       ],
       "delta_7d": 0,
@@ -7787,7 +8031,7 @@
       "full_name": "zli12321/Vision-Language-Models-Overview",
       "url": "https://github.com/zli12321/Vision-Language-Models-Overview",
       "description": "A most Frontend Collection and survey of vision-language model papers, and models GitHub repository. Continuous updates.",
-      "stars": 733,
+      "stars": 734,
       "forks": 47,
       "language": "HTML",
       "topics": [
@@ -7816,7 +8060,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -7909,6 +8153,10 @@
         {
           "date": "2026-11-29",
           "stars": 733
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 734
         }
       ],
       "delta_7d": 0,
@@ -7952,7 +8200,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8045,9 +8293,13 @@
         {
           "date": "2026-11-29",
           "stars": 593
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 593
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.57,
       "is_new": false
@@ -8071,7 +8323,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8163,6 +8415,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 559
+        },
+        {
+          "date": "2026-11-30",
           "stars": 559
         }
       ],
@@ -8195,7 +8451,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8288,6 +8544,10 @@
         {
           "date": "2026-11-29",
           "stars": 474
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 474
         }
       ],
       "delta_7d": -1,
@@ -8299,7 +8559,7 @@
       "full_name": "VITA-Group/VLM-3R",
       "url": "https://github.com/VITA-Group/VLM-3R",
       "description": "[CVPR 2026] VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction",
-      "stars": 458,
+      "stars": 459,
       "forks": 29,
       "language": "Python",
       "topics": [],
@@ -8310,7 +8570,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8403,9 +8663,13 @@
         {
           "date": "2026-11-29",
           "stars": 458
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 459
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 0.83,
       "is_new": false
@@ -8444,7 +8708,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8537,9 +8801,13 @@
         {
           "date": "2026-11-29",
           "stars": 450
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 450
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.46,
       "is_new": false
@@ -8569,7 +8837,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8661,6 +8929,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 389
+        },
+        {
+          "date": "2026-11-30",
           "stars": 389
         }
       ],
@@ -8684,7 +8956,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8777,6 +9049,10 @@
         {
           "date": "2026-11-29",
           "stars": 371
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 371
         }
       ],
       "delta_7d": 0,
@@ -8788,7 +9064,7 @@
       "full_name": "NVIDIA-Omniverse/usd-content-agents",
       "url": "https://github.com/NVIDIA-Omniverse/usd-content-agents",
       "description": "AI-powered agents for automating 3D content workflows using Vision-Language Models (VLMs). Content Agents analyze 3D assets and automate material assignment, physics property classification, and texture generation for USD files.",
-      "stars": 251,
+      "stars": 252,
       "forks": 26,
       "language": "Python",
       "topics": [],
@@ -8799,7 +9075,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -8892,9 +9168,13 @@
         {
           "date": "2026-11-29",
           "stars": 251
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 252
         }
       ],
-      "delta_7d": 2,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 1.17,
       "is_new": false
@@ -8922,7 +9202,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9015,6 +9295,10 @@
         {
           "date": "2026-11-29",
           "stars": 228
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 228
         }
       ],
       "delta_7d": 1,
@@ -9026,7 +9310,7 @@
       "full_name": "anyantudre/florence-2-cookbook",
       "url": "https://github.com/anyantudre/florence-2-cookbook",
       "description": "Unofficial notebooks and resources for Microsoft's Florence-2 vision-language model: inference, auto-labelling and fine-tuning.",
-      "stars": 225,
+      "stars": 224,
       "forks": 21,
       "language": "Jupyter Notebook",
       "topics": [
@@ -9051,7 +9335,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9144,11 +9428,15 @@
         {
           "date": "2026-11-29",
           "stars": 225
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 224
         }
       ],
-      "delta_7d": 0,
+      "delta_7d": -1,
       "delta_30d": null,
-      "velocity": 0.26,
+      "velocity": 0.25,
       "is_new": false
     },
     "XuankunRong/Awesome-LVLM-Safety": {
@@ -9166,7 +9454,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9258,6 +9546,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 225
+        },
+        {
+          "date": "2026-11-30",
           "stars": 225
         }
       ],
@@ -9293,7 +9585,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9386,6 +9678,10 @@
         {
           "date": "2026-11-29",
           "stars": 2695
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2695
         }
       ],
       "delta_7d": -1,
@@ -9397,8 +9693,8 @@
       "full_name": "1038lab/ComfyUI-QwenVL",
       "url": "https://github.com/1038lab/ComfyUI-QwenVL",
       "description": "ComfyUI-QwenVL custom node: Integrates the Qwen-VL series, including Qwen2.5-VL, Qwen3-VL, Qwen3.5-VL, Qwen3.6-VL (MoE), and Qwen3.8-VL, with GGUF support for advanced multimodal AI in text generation, image understanding, and video analysis.",
-      "stars": 934,
-      "forks": 153,
+      "stars": 936,
+      "forks": 152,
       "language": "Python",
       "topics": [
         "comfyui",
@@ -9413,7 +9709,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9506,9 +9802,13 @@
         {
           "date": "2026-11-29",
           "stars": 934
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 936
         }
       ],
-      "delta_7d": 4,
+      "delta_7d": 5,
       "delta_30d": null,
       "velocity": 1.53,
       "is_new": false
@@ -9533,14 +9833,14 @@
         "qwen3-vl",
         "reinforcement-learning"
       ],
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-30",
       "created_at": "2023-07-11",
       "archived": false,
       "categories": [
         "pretraining"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -9632,6 +9932,10 @@
         },
         {
           "date": "2026-11-29",
+          "stars": 5222
+        },
+        {
+          "date": "2026-11-30",
           "stars": 5222
         }
       ],
@@ -9842,7 +10146,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-17",
@@ -9895,9 +10199,13 @@
         {
           "date": "2026-11-29",
           "stars": 221
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 221
         }
       ],
-      "delta_7d": 1,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.88,
       "is_new": false
@@ -9921,7 +10229,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-23",
@@ -9950,9 +10258,13 @@
         {
           "date": "2026-11-29",
           "stars": 577
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 577
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 1.32,
       "is_new": false
@@ -9961,7 +10273,7 @@
       "full_name": "Sage-PhysicalAI/InternVLA-M1",
       "url": "https://github.com/Sage-PhysicalAI/InternVLA-M1",
       "description": "InternVLA-M1: A Spatially Guided Vision-Language-Action Framework for Generalist Robot Policy",
-      "stars": 438,
+      "stars": 439,
       "forks": 26,
       "language": "Python",
       "topics": [
@@ -9976,7 +10288,7 @@
         "pretraining"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-23",
@@ -10005,9 +10317,13 @@
         {
           "date": "2026-11-29",
           "stars": 438
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 439
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 1.0,
       "is_new": false
@@ -10016,8 +10332,8 @@
       "full_name": "Tencent/WePocketModel",
       "url": "https://github.com/Tencent/WePocketModel",
       "description": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.",
-      "stars": 395,
-      "forks": 12,
+      "stars": 421,
+      "forks": 13,
       "language": "Python",
       "topics": [
         "embedding",
@@ -10034,7 +10350,7 @@
         "unified-ug"
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-24",
@@ -10059,11 +10375,15 @@
         {
           "date": "2026-11-29",
           "stars": 395
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 421
         }
       ],
       "delta_7d": null,
       "delta_30d": null,
-      "velocity": 30.38,
+      "velocity": 30.07,
       "is_new": true
     }
   }

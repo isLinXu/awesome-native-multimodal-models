@@ -41,6 +41,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-27 | **Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning** | Zinuo Li, Yongxin Guo et al. | Video captioning directly reflects a Video Large Language Model's perception… | [📄 2611.36990](https://arxiv.org/abs/2611.36990) `cs.CV` |
+| 2026-11-27 | **Babelfish: Balancing Quality and Latency in SimulST** | Shiyang Deng, Nanjie Li et al. | Simultaneous speech translation requires deciding both when to translate and what to output fro… | [📄 2611.37088](https://arxiv.org/abs/2611.37088) `cs.CL` |
+| 2026-11-27 | **ERASCORE: Reference-Free Evaluation of Scene-Consistent Object Removal** | Yoojeong Lee, Sehwa Lee et al. | Evaluating object removal is challenging because ground-truth images are difficult to obtain an… | [📄 2611.37589](https://arxiv.org/abs/2611.37589) `cs.CV` |
+| 2026-11-26 | **Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026** | Guoqiang Hu, Chen Geng et al. | This paper describes our system for Track 1 (Understanding) of the NVVSpeech Challenge 2026… | [📄 2611.35670](https://arxiv.org/abs/2611.35670) `eess.AS` |
 | 2026-11-25 | **AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos** | Yuchen Zhou, Hongsheng Wu et al. | Embodied agents operating around people must not only recognize social cues… | [📄 2611.34347](https://arxiv.org/abs/2611.34347) `cs.CV` [💻](https://github.com/AIRIS-bench/AIRIS) |
 | 2026-11-25 | **Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many** | Zhuoqin Li, Jiayu Ding et al. | Counting how many times something happens is among the simplest questions about a video and amo… | [📄 2611.34657](https://arxiv.org/abs/2611.34657) `cs.CV` |
 | 2026-11-24 | **Reproducing the Speech Labels of Qwen3-Omni's Talker: Mimi in bf16, and a Last-Frame Pitfall** | Yuxuan Chen | Qwen3-Omni speaks through a Talker predicting 16 codebooks of a 12.5 Hz audio codec… | [📄 2611.32286](https://arxiv.org/abs/2611.32286) `cs.SD` |

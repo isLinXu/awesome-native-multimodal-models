@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:00:03Z",
+  "updated": "2026-11-30T10:08:25Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -24748,6 +24748,83 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-25"
+    },
+    "2611.36426": {
+      "title": "FoLA: Latent Forethought Guides Unified Image Generation",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36426",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35527": {
+      "title": "Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35527",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
+    },
+    "2611.36990": {
+      "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36990",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.37088": {
+      "title": "Babelfish: Balancing Quality and Latency in SimulST",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37088",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-27"
+    },
+    "2611.37589": {
+      "title": "ERASCORE: Reference-Free Evaluation of Scene-Consistent Object Removal",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37589",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.35670": {
+      "title": "Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35670",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "eess.AS",
+      "first_seen": "2026-11-26"
+    },
+    "2611.35399": {
+      "title": "Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35399",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-26"
     }
   }
 }
