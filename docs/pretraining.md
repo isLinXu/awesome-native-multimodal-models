@@ -48,6 +48,10 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-30 | **Semantic Delta Tokens for Autoregressive Video Generation** | Liyu Jia, Mingyuan Zhang et al. | Autoregressive (AR) generation is essential for long videos… | [📄 2611.40891](https://arxiv.org/abs/2611.40891) `cs.CV` |
+| 2026-11-30 | **The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders** | Reem Mohanty | Matching a garment to its catalog entry from a photograph is a routine component of visual sear… | [📄 2611.41388](https://arxiv.org/abs/2611.41388) `cs.CV` |
+| 2026-11-30 | **ForeSay: Reading World-Model Predictions with Language** | Yanshen Xie, Shicheng Yin et al. | Goal-image planners built on action-conditioned world models score each predicted outcome by it… | [📄 2611.41120](https://arxiv.org/abs/2611.41120) `cs.CV` |
+| 2026-11-29 | **MSK-LLaVA: A Multi-Image Vision-Language Model for Fracture Detection and Report Generation in Musculoskeletal Radiography** | Seowoo Lee, Jihun Kim et al. | Purpose: To develop and evaluate MSK-LLaVA, a multi-image musculoskeletal vision-language model… | [📄 2611.39669](https://arxiv.org/abs/2611.39669) `cs.CV` |
 | 2026-11-26 | **Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays** | Kang Liu, Zhuoqi Ma et al. | Medical vision-language models (VLMs) predominantly rely on global image-report alignment… | [📄 2611.35399](https://arxiv.org/abs/2611.35399) `cs.CV` |
 | 2026-11-25 | **Carrying Feature Ablations Across Sparse Autoencoder Seeds** | Karl Li | A vision encoder turns an image into one vector per patch, refined layer by layer… | [📄 2611.34637](https://arxiv.org/abs/2611.34637) `cs.CV` |
 | 2026-11-24 | **VenusOCR2.0: Towards Efficient and Effective Document Parsing** | Lei Li, Zheng Wei et al. | VenusOCR2.0, a compact 1B-parameter vision-language recognizer designed for both high-accuracy… | [📄 2611.32617](https://arxiv.org/abs/2611.32617) `cs.CV` [💻](https://github.com/flow3rdown/VenusOCR) |

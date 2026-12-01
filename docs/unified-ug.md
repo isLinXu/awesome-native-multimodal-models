@@ -57,6 +57,9 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-11-30 | **UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation** | Linghao Kong, Yunfan Yang et al. | In electron microscopy for materials research, general-purpose multimodal models struggle with… | [📄 2611.40639](https://arxiv.org/abs/2611.40639) `cs.AI` |
+| 2026-11-30 | **VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model** | Ziyang Liu, Jamie Tang et al. | Built upon remarkable advances in large language models (LLM) and vision-language models (VLM)… | [📄 2611.40705](https://arxiv.org/abs/2611.40705) `cs.CV` |
+| 2026-11-28 | **Robust Multimodal mmWave Beam Prediction under Sensor Degradation** | Saba M. Hosseini, Katarina Vuckovic et al. | Multimodal sensing-assisted deep learning has increasingly been adopted for mmWave beam predict… | [📄 2611.38477](https://arxiv.org/abs/2611.38477) `eess.SP` |
 | 2026-11-26 | **FoLA: Latent Forethought Guides Unified Image Generation** | Fuxiang Zhai, Sixiang Chen et al. | Unified multimodal models can identify visual requirements in a prompt that their generators st… | [📄 2611.36426](https://arxiv.org/abs/2611.36426) `cs.CV` |
 | 2026-11-26 | **Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal** | Yuxi Lu, Kunqi Li et al. | Cloud-free reconstruction from heavily obscured satellite imagery is inherently ambiguous… | [📄 2611.35527](https://arxiv.org/abs/2611.35527) `cs.CV` |
 | 2026-11-25 | **Can image generation help visual reasoning? An empirical study** | Xueyang Yu, Yifan Jing et al. | Language models think in words; then multimodal models might think in images… | [📄 2611.34935](https://arxiv.org/abs/2611.34935) `cs.LG` |
