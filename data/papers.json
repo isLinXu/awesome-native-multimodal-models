@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:42:32Z",
+  "updated": "2026-12-02T22:59:17Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -24957,6 +24957,171 @@
       "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-29"
+    },
+    "2612.02230": {
+      "title": "SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02230",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.00919": {
+      "title": "Residual Ordered Action Tokenization",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00919",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01985": {
+      "title": "Guiding Unified Multimodal Models to Generate Images from Long Prompts",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01985",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01618": {
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01618",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01594": {
+      "title": "Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01594",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01461": {
+      "title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01461",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.02084": {
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02084",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-01"
+    },
+    "2612.00985": {
+      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00985",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01735": {
+      "title": "Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01735",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-01"
+    },
+    "2612.00514": {
+      "title": "LFM3 Technical Report",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00514",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-11-30"
+    },
+    "2612.00337": {
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00337",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-30"
+    },
+    "2612.02243": {
+      "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02243",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.01508": {
+      "title": "SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01508",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2612.00288": {
+      "title": "ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00288",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-30"
+    },
+    "2612.00292": {
+      "title": "SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00292",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-30"
     }
   }
 }

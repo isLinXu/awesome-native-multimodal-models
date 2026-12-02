@@ -48,6 +48,10 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **What and Where: Side-Decoupled Language-Image Pre-Training** | Jinghua Hou, Zhe Liu et al. | Multimodal large language models (MLLMs) predominantly rely on CLIP-style vision encoders train… | [📄 2612.02243](https://arxiv.org/abs/2612.02243) `cs.CV` |
+| 2026-12-01 | **SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding** | Haoran Zhao, Biao Xiang et al. | Binary image--caption benchmarks reduce each item to one hard-negative decision… | [📄 2612.01508](https://arxiv.org/abs/2612.01508) `cs.CV` |
+| 2026-11-30 | **ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays** | Yinghong Yu, Tianming Du et al. | Medical vision-language models are limited by data… | [📄 2612.00288](https://arxiv.org/abs/2612.00288) `cs.CV` |
+| 2026-11-30 | **SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information** | Nicolas Stellwag, Caterina Galatà et al. | Histogram-based approximations of mutual information (MI) have long been used as multimodal sim… | [📄 2612.00292](https://arxiv.org/abs/2612.00292) `cs.CV` |
 | 2026-11-30 | **Semantic Delta Tokens for Autoregressive Video Generation** | Liyu Jia, Mingyuan Zhang et al. | Autoregressive (AR) generation is essential for long videos… | [📄 2611.40891](https://arxiv.org/abs/2611.40891) `cs.CV` |
 | 2026-11-30 | **The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders** | Reem Mohanty | Matching a garment to its catalog entry from a photograph is a routine component of visual sear… | [📄 2611.41388](https://arxiv.org/abs/2611.41388) `cs.CV` |
 | 2026-11-30 | **ForeSay: Reading World-Model Predictions with Language** | Yanshen Xie, Shicheng Yin et al. | Goal-image planners built on action-conditioned world models score each predicted outcome by it… | [📄 2611.41120](https://arxiv.org/abs/2611.41120) `cs.CV` |

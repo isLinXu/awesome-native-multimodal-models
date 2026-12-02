@@ -57,6 +57,8 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-01 | **Guiding Unified Multimodal Models to Generate Images from Long Prompts** | Hao Zhang, Jiaxin Qi et al. | Long prompts enable user control over content-rich image generation… | [📄 2612.01985](https://arxiv.org/abs/2612.01985) `cs.CV` |
+| 2026-12-01 | **WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation** | Shaobin Zhuang, Zhipeng Huang et al. | WeGen2, a native unified foundation model for multimodal creation with text, images… | [📄 2612.01618](https://arxiv.org/abs/2612.01618) `cs.CV` |
 | 2026-11-30 | **UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation** | Linghao Kong, Yunfan Yang et al. | In electron microscopy for materials research, general-purpose multimodal models struggle with… | [📄 2611.40639](https://arxiv.org/abs/2611.40639) `cs.AI` |
 | 2026-11-30 | **VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model** | Ziyang Liu, Jamie Tang et al. | Built upon remarkable advances in large language models (LLM) and vision-language models (VLM)… | [📄 2611.40705](https://arxiv.org/abs/2611.40705) `cs.CV` |
 | 2026-11-28 | **Robust Multimodal mmWave Beam Prediction under Sensor Degradation** | Saba M. Hosseini, Katarina Vuckovic et al. | Multimodal sensing-assisted deep learning has increasingly been adopted for mmWave beam predict… | [📄 2611.38477](https://arxiv.org/abs/2611.38477) `eess.SP` |
