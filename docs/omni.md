@@ -41,6 +41,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-02 | **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos** | Zihao Chen, Frédéric Li et al. | Medical instructional videos are one of the main ways to learn health-related procedures… | [📄 2612.03656](https://arxiv.org/abs/2612.03656) `cs.CV` |
+| 2026-12-02 | **Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions** | Sergio Burdisso, Hasindri Watawana et al. | Audio models are increasingly asked for decisions rather than text: which of these labels fits… | [📄 2612.04027](https://arxiv.org/abs/2612.04027) `cs.SD` |
 | 2026-12-01 | **Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants** | Shengjie Chen, Bohan Li | Modern neural speech systems bind a strong generator to its jointly trained acoustic decoder… | [📄 2612.01594](https://arxiv.org/abs/2612.01594) `cs.SD` |
 | 2026-12-01 | **EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants** | Chaeyoung Jung, Juil Koo et al. | Omni-modal LLMs perceive streaming video and audio… | [📄 2612.01461](https://arxiv.org/abs/2612.01461) `cs.CV` |
 | 2026-12-01 | **Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation** | Luxin Xu, Zhiqiu Zhang et al. | Assistants for everyday life and scientific work must engage with users in real time while carr… | [📄 2612.02084](https://arxiv.org/abs/2612.02084) `cs.AI` [💻](https://github.com/InternLM/Sage-Interaction) |

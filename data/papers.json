@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:59:17Z",
+  "updated": "2026-12-04T02:15:02Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25122,6 +25122,50 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-11-30"
+    },
+    "2612.03216": {
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03216",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-02"
+    },
+    "2612.02743": {
+      "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02743",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-01"
+    },
+    "2612.03656": {
+      "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03656",
+      "categories": [
+        "omni"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-02"
+    },
+    "2612.04027": {
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04027",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-02"
     }
   }
 }
