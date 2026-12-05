@@ -41,6 +41,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs** | Abduljalil Radman, Iram Fatima Aulakh et al. | Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) id… | [📄 2612.05855](https://arxiv.org/abs/2612.05855) `cs.CV` |
+| 2026-12-03 | **Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME** | Flavio Ingenito, Luca Comanducci et al. | Audio LLMs have advanced music understanding, yet how they combine audio and text remains uncle… | [📄 2612.05860](https://arxiv.org/abs/2612.05860) `eess.AS` |
 | 2026-12-02 | **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos** | Zihao Chen, Frédéric Li et al. | Medical instructional videos are one of the main ways to learn health-related procedures… | [📄 2612.03656](https://arxiv.org/abs/2612.03656) `cs.CV` |
 | 2026-12-02 | **Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions** | Sergio Burdisso, Hasindri Watawana et al. | Audio models are increasingly asked for decisions rather than text: which of these labels fits… | [📄 2612.04027](https://arxiv.org/abs/2612.04027) `cs.SD` |
 | 2026-12-01 | **Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants** | Shengjie Chen, Bohan Li | Modern neural speech systems bind a strong generator to its jointly trained acoustic decoder… | [📄 2612.01594](https://arxiv.org/abs/2612.01594) `cs.SD` |

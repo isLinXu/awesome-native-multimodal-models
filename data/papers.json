@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:15:02Z",
+  "updated": "2026-12-05T09:26:27Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25163,9 +25163,86 @@
       "categories": [
         "omni"
       ],
-      "score": 4.0,
+      "score": 4.5,
       "primary_category": "cs.SD",
       "first_seen": "2026-12-02"
+    },
+    "2612.06314": {
+      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06314",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05520": {
+      "title": "Efficient Generative Video Compression with Causal Latent Modeling",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05520",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05971": {
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05971",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06090": {
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06090",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05855": {
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05855",
+      "categories": [
+        "omni"
+      ],
+      "score": 16.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05860": {
+      "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05860",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "eess.AS",
+      "first_seen": "2026-12-03"
+    },
+    "2612.05241": {
+      "title": "Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05241",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-03"
     }
   }
 }

@@ -1,20 +1,22 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-04**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-05**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 2,259 |
-| 文档内可浏览条目 | 2,267 |
-| 近 7 天新发布 | 34 |
+| 收录论文（全量库） | 2,266 |
+| 文档内可浏览条目 | 2,274 |
+| 近 7 天新发布 | 38 |
 | 跟踪仓库 | 87 |
-| 跟踪仓库总 star | 235,939 |
+| 跟踪仓库总 star | 236,136 |
 
-## 🔢 Image & Video Tokenizers · 近 7 天新发布 2 篇
+## 🔢 Image & Video Tokenizers · 近 7 天新发布 4 篇
 
+- [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/abs/2612.06314) · `2026-12-03` · score 3.5
+- [Efficient Generative Video Compression with Causal Latent Modeling](https://arxiv.org/abs/2612.05520) · `2026-12-03` · score 3.0
 - [SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders](https://arxiv.org/abs/2612.02230) · `2026-12-01` · score 6.0
 - [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919) · `2026-12-01` · score 4.5
 
@@ -27,14 +29,18 @@
 - [VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model](https://arxiv.org/abs/2611.40705) · `2026-11-30` · score 3.0
 - [Robust Multimodal mmWave Beam Prediction under Sensor Degradation](https://arxiv.org/abs/2611.38477) · `2026-11-28` · score 3.0
 
-## 🌐 Any-to-Any Multimodal · 近 7 天新发布 1 篇
+## 🌐 Any-to-Any Multimodal · 近 7 天新发布 3 篇
 
+- [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971) · `2026-12-03` · score 6.0
+- [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) · `2026-12-03` · score 3.0
 - [HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas](https://arxiv.org/abs/2612.02743) · `2026-12-01` · score 3.0
 
-## 🎙️ Omni Models · 近 7 天新发布 17 篇
+## 🎙️ Omni Models · 近 7 天新发布 16 篇
 
+- [PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://arxiv.org/abs/2612.05855) · `2026-12-03` · score 16.0
+- [Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME](https://arxiv.org/abs/2612.05860) · `2026-12-03` · score 4.0
 - [MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos](https://arxiv.org/abs/2612.03656) · `2026-12-02` · score 8.5
-- [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) · `2026-12-02` · score 4.0
+- [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) · `2026-12-02` · score 4.5
 - [Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants](https://arxiv.org/abs/2612.01594) · `2026-12-01` · score 4.5
 - [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461) · `2026-12-01` · score 4.5
 - [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · `2026-12-01` · score 4.0
@@ -43,12 +49,11 @@
 - [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580) · `2026-11-30` · score 6.5
 - [LFM3 Technical Report](https://arxiv.org/abs/2612.00514) · `2026-11-30` · score 6.5
 - [PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments](https://arxiv.org/abs/2611.40424) · `2026-11-30` · score 5.0
-- [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](https://arxiv.org/abs/2611.40810) · `2026-11-30` · score 3.5
-- [Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair](https://arxiv.org/abs/2611.40698) · `2026-11-30` · score 3.0
-- …… 另有 5 篇，见 [docs/omni.md](omni.md)
+- …… 另有 4 篇，见 [docs/omni.md](omni.md)
 
-## 🧠 Pretraining Foundations · 近 7 天新发布 8 篇
+## 🧠 Pretraining Foundations · 近 7 天新发布 9 篇
 
+- [Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP](https://arxiv.org/abs/2612.05241) · `2026-12-03` · score 3.0
 - [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) · `2026-12-01` · score 3.5
 - [SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding](https://arxiv.org/abs/2612.01508) · `2026-12-01` · score 3.0
 - [ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays](https://arxiv.org/abs/2612.00288) · `2026-11-30` · score 8.5
@@ -62,13 +67,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 783 | +472 | — | unified-ug |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,170 | +118 | — | omni |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,099 | +112 | — | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,657 | +53 | — | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,223 | +37 | — | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,296 | +28 | — | pretraining |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,816 | +23 | — | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,691 | +22 | — | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,228 | +20 | — | omni |
-| [**Tencent-Hunyuan/UniRL**](https://github.com/Tencent-Hunyuan/UniRL) | 1,066 | +14 | — | unified-ug |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 895 | +549 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,127 | +127 | — | omni |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,176 | +121 | — | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,673 | +68 | — | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,239 | +50 | — | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,302 | +32 | — | pretraining |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,818 | +23 | — | omni |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,693 | +16 | — | pretraining |
+| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 618 | +14 | — | unified-ug |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,221 | +12 | — | omni |

@@ -53,6 +53,8 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?** | Yusuf Dalva, Arpit Bansal et al. | Training generative vision models natively across multiple resolutions and aspect ratios is cos… | [📄 2612.06314](https://arxiv.org/abs/2612.06314) `cs.CV` |
+| 2026-12-03 | **Efficient Generative Video Compression with Causal Latent Modeling** | Chuqin Zhou, Xiaoyue Ling et al. | Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventio… | [📄 2612.05520](https://arxiv.org/abs/2612.05520) `cs.CV` |
 | 2026-12-01 | **SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders** | Fahad Ahmad, Peter Eisert et al. | Co-speech gestures are essential for expressive virtual humans… | [📄 2612.02230](https://arxiv.org/abs/2612.02230) `cs.CV` |
 | 2026-12-01 | **Residual Ordered Action Tokenization** | Kai Zhao, Zhixing Yang et al. | Action tokenization is essential for autoregressive policies in vision-language-action (VLA) mo… | [📄 2612.00919](https://arxiv.org/abs/2612.00919) `cs.CV` |
 | 2026-11-25 | **DeltaRAE: Derivative Tokenization for Long Video Generation** | Mingzhuo Yu, Shengcao Cao et al. | Latent video generators are trained on clips of a few seconds… | [📄 2611.33886](https://arxiv.org/abs/2611.33886) `cs.CV` |
