@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-05**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-06**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,9 +9,9 @@
 | :-- | --: |
 | 收录论文（全量库） | 2,266 |
 | 文档内可浏览条目 | 2,274 |
-| 近 7 天新发布 | 38 |
+| 近 7 天新发布 | 37 |
 | 跟踪仓库 | 87 |
-| 跟踪仓库总 star | 236,136 |
+| 跟踪仓库总 star | 236,261 |
 
 ## 🔢 Image & Video Tokenizers · 近 7 天新发布 4 篇
 
@@ -20,14 +20,13 @@
 - [SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders](https://arxiv.org/abs/2612.02230) · `2026-12-01` · score 6.0
 - [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919) · `2026-12-01` · score 4.5
 
-## 🖼️ Unified Understanding + Generation · 近 7 天新发布 6 篇
+## 🖼️ Unified Understanding + Generation · 近 7 天新发布 5 篇
 
 - [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) · `2026-12-02` · score 3.5
 - [Guiding Unified Multimodal Models to Generate Images from Long Prompts](https://arxiv.org/abs/2612.01985) · `2026-12-01` · score 6.5
 - [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618) · `2026-12-01` · score 6.0
 - [UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation](https://arxiv.org/abs/2611.40639) · `2026-11-30` · score 6.0
 - [VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model](https://arxiv.org/abs/2611.40705) · `2026-11-30` · score 3.0
-- [Robust Multimodal mmWave Beam Prediction under Sensor Degradation](https://arxiv.org/abs/2611.38477) · `2026-11-28` · score 3.0
 
 ## 🌐 Any-to-Any Multimodal · 近 7 天新发布 3 篇
 
@@ -67,13 +66,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 895 | +549 | — | unified-ug |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,127 | +127 | — | omni |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,176 | +121 | — | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,673 | +68 | — | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,239 | +50 | — | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,302 | +32 | — | pretraining |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,818 | +23 | — | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,693 | +16 | — | pretraining |
-| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 618 | +14 | — | unified-ug |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,221 | +12 | — | omni |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 953 | +558 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,158 | +146 | — | omni |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,179 | +91 | — | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,682 | +75 | — | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,246 | +57 | — | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,301 | +29 | +132 | pretraining |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,700 | +24 | +126 | pretraining |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,823 | +24 | — | omni |
+| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 619 | +13 | — | unified-ug |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,222 | +12 | +146 | omni |
