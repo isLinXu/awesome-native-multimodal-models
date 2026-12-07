@@ -1,71 +1,84 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-11-30**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-07**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 2,228 |
-| 文档内可浏览条目 | 2,236 |
-| 近 7 天新发布 | 26 |
-| 跟踪仓库 | 86 |
-| 跟踪仓库总 star | 234,894 |
+| 收录论文（全量库） | 2,275 |
+| 文档内可浏览条目 | 2,283 |
+| 近 7 天新发布 | 44 |
+| 跟踪仓库 | 87 |
+| 跟踪仓库总 star | 236,419 |
 
-## 🔢 Image & Video Tokenizers · 近 7 天新发布 2 篇
+## 🔢 Image & Video Tokenizers · 近 7 天新发布 4 篇
 
-- [DeltaRAE: Derivative Tokenization for Long Video Generation](https://arxiv.org/abs/2611.33886) · `2026-11-25` · score 3.0
-- [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) · `2026-11-25` · score 3.0
+- [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/abs/2612.06314) · `2026-12-03` · score 3.5
+- [Efficient Generative Video Compression with Causal Latent Modeling](https://arxiv.org/abs/2612.05520) · `2026-12-03` · score 3.0
+- [SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders](https://arxiv.org/abs/2612.02230) · `2026-12-01` · score 6.0
+- [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919) · `2026-12-01` · score 4.5
 
 ## 🖼️ Unified Understanding + Generation · 近 7 天新发布 9 篇
 
-- [FoLA: Latent Forethought Guides Unified Image Generation](https://arxiv.org/abs/2611.36426) · `2026-11-26` · score 7.0
-- [Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal](https://arxiv.org/abs/2611.35527) · `2026-11-26` · score 3.0
-- [Can image generation help visual reasoning? An empirical study](https://arxiv.org/abs/2611.34935) · `2026-11-25` · score 7.0
-- [ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models](https://arxiv.org/abs/2611.33761) · `2026-11-25` · score 5.5
-- [Replay Before You Reply: Second-Look Prompting for Unified Multimodal Encoding](https://arxiv.org/abs/2611.30909) · `2026-11-23` · score 6.0
-- [Pixel as the Common Language: Unified Multimodal Embedding via Visual Rendering](https://arxiv.org/abs/2611.30069) · `2026-11-23` · score 6.0
-- [Auxiliary Clues Aware's Geometry Problem Solving](https://arxiv.org/abs/2611.30617) · `2026-11-23` · score 3.5
-- [Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237) · `2026-11-23` · score 3.0
-- [UMAMI: A Multimodal Benchmark Dataset for Evidence-Grounded Dietary Decisions](https://arxiv.org/abs/2611.31068) · `2026-11-23` · score 3.0
+- [Unifying Expert Distillation for Multimodal Understanding and Generation](https://arxiv.org/abs/2612.06875) · `2026-12-04` · score 6.5
+- [Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space](https://arxiv.org/abs/2612.07173) · `2026-12-04` · score 6.0
+- [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732) · `2026-12-04` · score 3.0
+- [Flux Learns to Write](https://arxiv.org/abs/2612.06439) · `2026-12-03` · score 3.0
+- [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) · `2026-12-02` · score 3.5
+- [Guiding Unified Multimodal Models to Generate Images from Long Prompts](https://arxiv.org/abs/2612.01985) · `2026-12-01` · score 6.5
+- [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618) · `2026-12-01` · score 6.0
+- [UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation](https://arxiv.org/abs/2611.40639) · `2026-11-30` · score 6.0
+- [VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model](https://arxiv.org/abs/2611.40705) · `2026-11-30` · score 3.0
 
-## 🌐 Any-to-Any Multimodal · 近 7 天新发布 0 篇
+## 🌐 Any-to-Any Multimodal · 近 7 天新发布 4 篇
 
-_本周没有新发布的命中论文，赛道可能进入平台期，或关键词需要补充。_
+- [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971) · `2026-12-03` · score 6.0
+- [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) · `2026-12-03` · score 3.0
+- [FAR-1: a robotics-native omni-model](https://arxiv.org/abs/2612.06623) · `2026-12-03` · score 3.0
+- [HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas](https://arxiv.org/abs/2612.02743) · `2026-12-01` · score 3.0
 
-## 🎙️ Omni Models · 近 7 天新发布 9 篇
+## 🎙️ Omni Models · 近 7 天新发布 17 篇
 
-- [Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning](https://arxiv.org/abs/2611.36990) · `2026-11-27` · score 6.5
-- [Babelfish: Balancing Quality and Latency in SimulST](https://arxiv.org/abs/2611.37088) · `2026-11-27` · score 4.5
-- [ERASCORE: Reference-Free Evaluation of Scene-Consistent Object Removal](https://arxiv.org/abs/2611.37589) · `2026-11-27` · score 3.0
-- [Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026](https://arxiv.org/abs/2611.35670) · `2026-11-26` · score 4.0
-- [AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos](https://arxiv.org/abs/2611.34347) · `2026-11-25` · score 4.0
-- [Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many](https://arxiv.org/abs/2611.34657) · `2026-11-25` · score 3.0
-- [Reproducing the Speech Labels of Qwen3-Omni's Talker: Mimi in bf16, and a Last-Frame Pitfall](https://arxiv.org/abs/2611.32286) · `2026-11-24` · score 7.0
-- [Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents](https://arxiv.org/abs/2611.31891) · `2026-11-24` · score 3.5
-- [UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction](https://arxiv.org/abs/2611.30157) · `2026-11-23` · score 6.5
+- [Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech](https://arxiv.org/abs/2612.07578) · `2026-12-04` · score 9.0
+- [PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://arxiv.org/abs/2612.05855) · `2026-12-03` · score 16.0
+- [Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME](https://arxiv.org/abs/2612.05860) · `2026-12-03` · score 4.0
+- [O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding](https://arxiv.org/abs/2612.06478) · `2026-12-03` · score 3.0
+- [MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos](https://arxiv.org/abs/2612.03656) · `2026-12-02` · score 8.5
+- [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) · `2026-12-02` · score 4.5
+- [Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants](https://arxiv.org/abs/2612.01594) · `2026-12-01` · score 4.5
+- [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461) · `2026-12-01` · score 4.5
+- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · `2026-12-01` · score 4.0
+- [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985) · `2026-12-01` · score 3.0
+- [Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning](https://arxiv.org/abs/2612.01735) · `2026-12-01` · score 3.0
+- [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580) · `2026-11-30` · score 6.5
+- …… 另有 5 篇，见 [docs/omni.md](omni.md)
 
-## 🧠 Pretraining Foundations · 近 7 天新发布 6 篇
+## 🧠 Pretraining Foundations · 近 7 天新发布 10 篇
 
-- [Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays](https://arxiv.org/abs/2611.35399) · `2026-11-26` · score 8.5
-- [Carrying Feature Ablations Across Sparse Autoencoder Seeds](https://arxiv.org/abs/2611.34637) · `2026-11-25` · score 3.0
-- [VenusOCR2.0: Towards Efficient and Effective Document Parsing](https://arxiv.org/abs/2611.32617) · `2026-11-24` · score 3.5
-- [Token Pruning Needs a Protected Sink Token: Coherent Spatial Aggregation in Vision Transformers](https://arxiv.org/abs/2611.31025) · `2026-11-23` · score 3.0
-- [Where Compositionality Hides: Shared-Content Interference in Vision-Language Retrieval](https://arxiv.org/abs/2611.30538) · `2026-11-23` · score 3.0
-- [CLIP-FMoE: Scalable CLIP via Fused Mixture-of-Experts with Enforced Specialization](https://arxiv.org/abs/2611.30233) · `2026-11-23` · score 3.0
+- [Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences](https://arxiv.org/abs/2612.07253) · `2026-12-04` · score 9.5
+- [An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision](https://arxiv.org/abs/2612.07933) · `2026-12-04` · score 4.5
+- [Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP](https://arxiv.org/abs/2612.05241) · `2026-12-03` · score 3.0
+- [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) · `2026-12-01` · score 3.5
+- [SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding](https://arxiv.org/abs/2612.01508) · `2026-12-01` · score 3.0
+- [ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays](https://arxiv.org/abs/2612.00288) · `2026-11-30` · score 8.5
+- [Semantic Delta Tokens for Autoregressive Video Generation](https://arxiv.org/abs/2611.40891) · `2026-11-30` · score 4.5
+- [The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders](https://arxiv.org/abs/2611.41388) · `2026-11-30` · score 3.5
+- [ForeSay: Reading World-Model Predictions with Language](https://arxiv.org/abs/2611.41120) · `2026-11-30` · score 3.0
+- [SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information](https://arxiv.org/abs/2612.00292) · `2026-11-30` · score 3.0
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,031 | +116 | — | omni |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,102 | +81 | — | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,193 | +46 | — | omni |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,805 | +38 | — | omni |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,217 | +35 | — | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,613 | +35 | — | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,680 | +33 | — | pretraining |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,277 | +32 | — | pretraining |
-| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 609 | +13 | — | unified-ug |
-| [**NVlabs/Eagle**](https://github.com/NVlabs/Eagle) | 3,875 | +12 | — | pretraining |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,020 | +599 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,178 | +147 | +581 | omni |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,185 | +83 | +343 | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,692 | +79 | +222 | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,258 | +65 | +201 | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,306 | +29 | +131 | pretraining |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,702 | +22 | +125 | pretraining |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,826 | +21 | +118 | omni |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,230 | +13 | +147 | omni |
+| [**AIFrontierLab/TorchUMM**](https://github.com/AIFrontierLab/TorchUMM) | 622 | +13 | +51 | unified-ug |
