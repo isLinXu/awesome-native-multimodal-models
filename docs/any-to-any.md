@@ -40,6 +40,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-03 | **FAR-1: a robotics-native omni-model** | FAR Technical Staff | FAR-1, a state-of-the-art foundation model for robotics and physical intelligence… | [📄 2612.06623](https://arxiv.org/abs/2612.06623) `cs.CV` |
 | 2026-12-03 | **Next-WAM: Any-to-any World Action Model for Robotic Manipulation** | Dongming Wu, Xilin He et al. | Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipula… | [📄 2612.05971](https://arxiv.org/abs/2612.05971) `cs.RO` |
 | 2026-12-03 | **SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning** | Haoxiang Ma, Jiahao Jiang et al. | How training data are organized shapes what a model learns… | [📄 2612.06090](https://arxiv.org/abs/2612.06090) `cs.RO` [💻](https://github.com/Sage-PhysicalAI/SageVLA-A-series) |
 | 2026-12-01 | **HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas** | Anirban Samaddar, Semin Joung et al. | Future fusion systems depend on complementary diagnostics… | [📄 2612.02743](https://arxiv.org/abs/2612.02743) `cs.AI` |

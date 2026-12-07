@@ -48,6 +48,8 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-04 | **Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences** | Akshit Jindal, Saket Anand et al. | The need for model-level ownership verification grows as checkpoints are fine-tuned… | [📄 2612.07253](https://arxiv.org/abs/2612.07253) `cs.CR` |
+| 2026-12-04 | **An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision** | Han Liu, Bogdan Georgescu et al. | Routine radiology reports offer abundant supervision for medical foundation models (FMs)… | [📄 2612.07933](https://arxiv.org/abs/2612.07933) `cs.CV` |
 | 2026-12-03 | **Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP** | Md Ismiel Hossen Abir, Nayeema Ferdous et al. | Parkinson's disease (PD) is a progressive neurodegenerative disorder that presents significant… | [📄 2612.05241](https://arxiv.org/abs/2612.05241) `cs.AI` |
 | 2026-12-01 | **What and Where: Side-Decoupled Language-Image Pre-Training** | Jinghua Hou, Zhe Liu et al. | Multimodal large language models (MLLMs) predominantly rely on CLIP-style vision encoders train… | [📄 2612.02243](https://arxiv.org/abs/2612.02243) `cs.CV` |
 | 2026-12-01 | **SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding** | Haoran Zhao, Biao Xiang et al. | Binary image--caption benchmarks reduce each item to one hard-negative decision… | [📄 2612.01508](https://arxiv.org/abs/2612.01508) `cs.CV` |

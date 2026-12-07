@@ -57,6 +57,10 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-04 | **Unifying Expert Distillation for Multimodal Understanding and Generation** | Quanfeng Lu, Yike Wang et al. | Can a model that already understands, generates, and edits images improve all three capabilitie… | [📄 2612.06875](https://arxiv.org/abs/2612.06875) `cs.CV` |
+| 2026-12-04 | **Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space** | Tianrun Xu, Qixun Wang et al. | Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning… | [📄 2612.07173](https://arxiv.org/abs/2612.07173) `cs.CV` |
+| 2026-12-04 | **Unified Continuous Diffusion for Multimodal Modeling** | Jiho Park, Sanghyun Lee et al. | Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: th… | [📄 2612.06732](https://arxiv.org/abs/2612.06732) `cs.AI` |
+| 2026-12-03 | **Flux Learns to Write** | Onkar Susladkar, Tushar Prakash et al. | Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens… | [📄 2612.06439](https://arxiv.org/abs/2612.06439) `cs.CV` |
 | 2026-12-02 | **Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model** | Yiqian Zhang, Xiangzhao Hao et al. | Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual un… | [📄 2612.03216](https://arxiv.org/abs/2612.03216) `cs.CV` [💻](https://github.com/ernie-research/Beers) |
 | 2026-12-01 | **Guiding Unified Multimodal Models to Generate Images from Long Prompts** | Hao Zhang, Jiaxin Qi et al. | Long prompts enable user control over content-rich image generation… | [📄 2612.01985](https://arxiv.org/abs/2612.01985) `cs.CV` |
 | 2026-12-01 | **WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation** | Shaobin Zhuang, Zhipeng Huang et al. | WeGen2, a native unified foundation model for multimodal creation with text, images… | [📄 2612.01618](https://arxiv.org/abs/2612.01618) `cs.CV` |

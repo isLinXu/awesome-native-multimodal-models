@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:06:16Z",
+  "updated": "2026-12-07T10:07:57Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25087,7 +25087,7 @@
         "pretraining"
       ],
       "score": 3.5,
-      "primary_category": "cs.CV",
+      "primary_category": "",
       "first_seen": "2026-12-01"
     },
     "2612.01508": {
@@ -25243,6 +25243,105 @@
       "score": 3.0,
       "primary_category": "cs.AI",
       "first_seen": "2026-12-03"
+    },
+    "2612.06875": {
+      "title": "Unifying Expert Distillation for Multimodal Understanding and Generation",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06875",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.07173": {
+      "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07173",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06732": {
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06732",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06439": {
+      "title": "Flux Learns to Write",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06439",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.06623": {
+      "title": "FAR-1: a robotics-native omni-model",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06623",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.07578": {
+      "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07578",
+      "categories": [
+        "omni"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-04"
+    },
+    "2612.06478": {
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06478",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-03"
+    },
+    "2612.07253": {
+      "title": "Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07253",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-04"
+    },
+    "2612.07933": {
+      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07933",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
     }
   }
 }

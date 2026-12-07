@@ -41,6 +41,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-04 | **Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech** | Haoyu Zhang, Jiajun Deng et al. | Full-duplex spoken dialogue models must continuously coordinate speaking and listening… | [📄 2612.07578](https://arxiv.org/abs/2612.07578) `cs.CL` |
+| 2026-12-03 | **O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding** | Qi Long, Ziyi Rong et al. | Existing agentic video understanding solutions lack in-depth visual grounding capability or hig… | [📄 2612.06478](https://arxiv.org/abs/2612.06478) `cs.CV` |
 | 2026-12-03 | **PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs** | Abduljalil Radman, Iram Fatima Aulakh et al. | Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) id… | [📄 2612.05855](https://arxiv.org/abs/2612.05855) `cs.CV` |
 | 2026-12-03 | **Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME** | Flavio Ingenito, Luca Comanducci et al. | Audio LLMs have advanced music understanding, yet how they combine audio and text remains uncle… | [📄 2612.05860](https://arxiv.org/abs/2612.05860) `eess.AS` |
 | 2026-12-02 | **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos** | Zihao Chen, Frédéric Li et al. | Medical instructional videos are one of the main ways to learn health-related procedures… | [📄 2612.03656](https://arxiv.org/abs/2612.03656) `cs.CV` |
