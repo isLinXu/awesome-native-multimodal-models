@@ -53,6 +53,7 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-05 | **GVC-LR: Loss-Resilient Generative Video Compression at Ultra-Low Bitrates** | Tianjian Dang, Sixian Wang et al. | Delivering perceptually high-quality real-time video over unreliable networks remains challengi… | [📄 2612.08940](https://arxiv.org/abs/2612.08940) `eess.IV` |
 | 2026-12-03 | **ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?** | Yusuf Dalva, Arpit Bansal et al. | Training generative vision models natively across multiple resolutions and aspect ratios is cos… | [📄 2612.06314](https://arxiv.org/abs/2612.06314) `cs.CV` |
 | 2026-12-03 | **Efficient Generative Video Compression with Causal Latent Modeling** | Chuqin Zhou, Xiaoyue Ling et al. | Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventio… | [📄 2612.05520](https://arxiv.org/abs/2612.05520) `cs.CV` |
 | 2026-12-01 | **SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders** | Fahad Ahmad, Peter Eisert et al. | Co-speech gestures are essential for expressive virtual humans… | [📄 2612.02230](https://arxiv.org/abs/2612.02230) `cs.CV` |

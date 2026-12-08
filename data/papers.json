@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:07:57Z",
+  "updated": "2026-12-08T12:07:13Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25274,7 +25274,7 @@
         "unified-ug"
       ],
       "score": 3.0,
-      "primary_category": "cs.AI",
+      "primary_category": "",
       "first_seen": "2026-12-04"
     },
     "2612.06439": {
@@ -25342,6 +25342,149 @@
       "score": 4.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-04"
+    },
+    "2612.08940": {
+      "title": "GVC-LR: Loss-Resilient Generative Video Compression at Ultra-Low Bitrates",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08940",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "eess.IV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.10625": {
+      "title": "UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10625",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.5,
+      "primary_category": "eess.AS",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10676": {
+      "title": "PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10676",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.DC",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09674": {
+      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09674",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-06"
+    },
+    "2612.08380": {
+      "title": "Semantic Segmentation Through Aligned Generation",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.08380",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2612.10851": {
+      "title": "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10851",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09231": {
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09231",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-05"
+    },
+    "2612.11004": {
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11004",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-07"
+    },
+    "2612.11226": {
+      "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11226",
+      "categories": [
+        "omni"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10316": {
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10316",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-07"
+    },
+    "2612.09747": {
+      "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09747",
+      "categories": [
+        "omni"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.IR",
+      "first_seen": "2026-12-06"
+    },
+    "2612.08495": {
+      "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08495",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-05"
+    },
+    "2612.10258": {
+      "title": "FBD-CLIP: Discriminative Alignment via Foreground-Background Collaborative Decomposition for Long-Text CLIP Fine-Tuning",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10258",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
     }
   }
 }
