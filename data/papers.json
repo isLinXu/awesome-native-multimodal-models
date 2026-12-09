@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:07:13Z",
+  "updated": "2026-12-09T13:06:55Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25485,6 +25485,72 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-07"
+    },
+    "2612.12550": {
+      "title": "Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12550",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.IT",
+      "first_seen": "2026-12-08"
+    },
+    "2612.13205": {
+      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13205",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-08"
+    },
+    "2612.11830": {
+      "title": "SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.11830",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-05"
+    },
+    "2612.12517": {
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-08"
+    },
+    "2612.12641": {
+      "title": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.12641",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-07"
+    },
+    "2612.12587": {
+      "title": "Evaluating ImageNet Xception and Radial Fourier Features alongside Frozen CLIP for Deepfake Detection",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12587",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-08"
     }
   }
 }

@@ -41,6 +41,8 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-08 | **Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model** | Jie Jin, Ziyin Ma et al. | A voice assistant must start replying within a second… | [📄 2612.12517](https://arxiv.org/abs/2612.12517) `cs.CL` [💻](https://github.com/adventists-ai/sophon-realtime) |
+| 2026-12-07 | **Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge** | Lina Na, Aref Farhadipour et al. | The UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio… | [📄 2612.12641](https://arxiv.org/abs/2612.12641) `cs.SD` |
 | 2026-12-07 | **AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue** | Yijing Chen, Shaojie Zhang et al. | Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex… | [📄 2612.11004](https://arxiv.org/abs/2612.11004) `cs.CL` |
 | 2026-12-07 | **ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction** | Renrui Zhang, Siyin Wang et al. | Real-world human-robot interaction is inherently continuous… | [📄 2612.11226](https://arxiv.org/abs/2612.11226) `cs.AI` |
 | 2026-12-07 | **Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models** | Jia-Kai Dong, Zhao Xu et al. | Optimization-based acoustic jailbreaks can achieve high attack success against undefended large… | [📄 2612.10316](https://arxiv.org/abs/2612.10316) `cs.SD` |
