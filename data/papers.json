@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:06:55Z",
+  "updated": "2026-12-10T15:38:04Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25549,6 +25549,72 @@
         "pretraining"
       ],
       "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-08"
+    },
+    "2612.15424": {
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15424",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14354": {
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14354",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14553": {
+      "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14553",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14545": {
+      "title": "Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14545",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.15175": {
+      "title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15175",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14088": {
+      "title": "PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.14088",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 9.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-08"
     }

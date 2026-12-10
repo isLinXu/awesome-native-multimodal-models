@@ -48,6 +48,9 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-09 | **Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models** | Zhiqian Yang, Bowen Wang et al. | Training-free visual token compression enables efficient video understanding with large languag… | [📄 2612.14545](https://arxiv.org/abs/2612.14545) `cs.CV` |
+| 2026-12-09 | **vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms** | Shota Sato, Hajime Kiyama et al. | Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features… | [📄 2612.15175](https://arxiv.org/abs/2612.15175) `cs.CL` |
+| 2026-12-08 | **PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory** | Xianhui Lu, Guangyi Deng et al. | Modern vision encoders produce increasingly long streams of visual tokens… | [📄 2612.14088](https://arxiv.org/abs/2612.14088) `cs.CV` |
 | 2026-12-08 | **Evaluating ImageNet Xception and Radial Fourier Features alongside Frozen CLIP for Deepfake Detection** | Ashish Pandey, Sandesh Kuikel et al. | Frozen pretrained features support deepfake detection… | [📄 2612.12587](https://arxiv.org/abs/2612.12587) `cs.CV` |
 | 2026-12-07 | **FBD-CLIP: Discriminative Alignment via Foreground-Background Collaborative Decomposition for Long-Text CLIP Fine-Tuning** | Yiyang Yao, Shanglin Liu et al. | Contrastive Language-Image Pre-training (CLIP) struggles with long-text scenarios where caption… | [📄 2612.10258](https://arxiv.org/abs/2612.10258) `cs.CV` |
 | 2026-12-04 | **Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences** | Akshit Jindal, Saket Anand et al. | The need for model-level ownership verification grows as checkpoints are fine-tuned… | [📄 2612.07253](https://arxiv.org/abs/2612.07253) `cs.CR` |
