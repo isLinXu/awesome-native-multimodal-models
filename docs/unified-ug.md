@@ -57,6 +57,7 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-09 | **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** | Zekai Zhang, Yanran Zhang et al. | Language conveys meaning through characters, images and videos capture appearance and motion in… | [📄 2612.15631](https://arxiv.org/abs/2612.15631) `cs.AI` [💻](https://github.com/QwenLM/Qwen-SVG) |
 | 2026-12-09 | **OmniSyntax: Code as a Unified Multimodal Representation for Agents** | Yuanhao Ban, Hengguang Zhou et al. | Multimodal models typically require a dedicated encoder and alignment training for each new mod… | [📄 2612.15424](https://arxiv.org/abs/2612.15424) `cs.LG` |
 | 2026-12-08 | **JanusWorld: Your World Generator is Also a World Memorizer** | Zhengxuan Wei, Hanzhuo Huang et al. | Video world models must preserve scene content throughout camera exploration and revisits… | [📄 2612.13205](https://arxiv.org/abs/2612.13205) `cs.CV` |
 | 2026-12-07 | **UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis** | Chung Tran, Xiaoxue Gao et al. | Visual and spoken storytelling supports cognitive development and contextual vocabulary acquisi… | [📄 2612.10625](https://arxiv.org/abs/2612.10625) `eess.AS` |

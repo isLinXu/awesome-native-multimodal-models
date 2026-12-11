@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:38:04Z",
+  "updated": "2026-12-11T16:46:08Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25617,6 +25617,72 @@
       "score": 9.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-08"
+    },
+    "2612.17316": {
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17316",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.15631": {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-09"
+    },
+    "2612.16276": {
+      "title": "Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16276",
+      "categories": [
+        "omni"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.NI",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16466": {
+      "title": "OmniSG: Omni-modal Scene Graph Parser",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16466",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.17231": {
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17231",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16796": {
+      "title": "Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16796",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
     }
   }
 }

@@ -41,6 +41,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-10 | **Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction** | Ziqian Liu, Minghao Li et al. | Full-duplex omni models are transforming human-AI interaction from turn-based exchanges into co… | [📄 2612.16276](https://arxiv.org/abs/2612.16276) `cs.NI` |
+| 2026-12-10 | **OmniSG: Omni-modal Scene Graph Parser** | Yue Zhang, Yixin Yan et al. | Scene graphs represent a scene as object instances and their relations… | [📄 2612.16466](https://arxiv.org/abs/2612.16466) `cs.CV` |
+| 2026-12-10 | **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents** | Akshat Pandey, Aryan Jain et al. | Tool-calling agents let language models act through external APIs and are now used in many assi… | [📄 2612.17231](https://arxiv.org/abs/2612.17231) `cs.AI` |
 | 2026-12-09 | **DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks** | Aryan Vijay Bhosale, Kaousheik Jayakumar et al. | Personal AI assistants must perceive and understand changes in their surroundings while interac… | [📄 2612.14354](https://arxiv.org/abs/2612.14354) `cs.CV` |
 | 2026-12-09 | **Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction** | Kexin Liu, Makayla Chang et al. | In embodied human-robot interaction, people often refer to objects with underspecified language… | [📄 2612.14553](https://arxiv.org/abs/2612.14553) `cs.RO` |
 | 2026-12-08 | **Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model** | Jie Jin, Ziyin Ma et al. | A voice assistant must start replying within a second… | [📄 2612.12517](https://arxiv.org/abs/2612.12517) `cs.CL` [💻](https://github.com/adventists-ai/sophon-realtime) |
