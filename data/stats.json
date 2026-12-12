@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T16:48:47Z",
+  "generated_at": "2026-12-12T15:50:17Z",
   "papers_total": 2306,
   "papers_in_docs": 2314,
-  "papers_new_7d": 37,
-  "papers_last_30d": 148,
+  "papers_new_7d": 30,
+  "papers_last_30d": 142,
   "repos_total": 87,
-  "repos_stars_total": 236942,
+  "repos_stars_total": 237058,
   "categories": {
     "tokenizers": {
       "name": "Image & Video Tokenizers",
@@ -17,8 +17,8 @@
     "unified-ug": {
       "name": "Unified Understanding + Generation",
       "papers": 632,
-      "papers_last_30d": 36,
-      "papers_new_7d": 11,
+      "papers_last_30d": 34,
+      "papers_new_7d": 7,
       "rows_in_doc": 632
     },
     "any-to-any": {
@@ -31,15 +31,15 @@
     "omni": {
       "name": "Omni Models",
       "papers": 807,
-      "papers_last_30d": 57,
-      "papers_new_7d": 13,
+      "papers_last_30d": 55,
+      "papers_new_7d": 12,
       "rows_in_doc": 807
     },
     "pretraining": {
       "name": "Pretraining Foundations",
       "papers": 526,
-      "papers_last_30d": 32,
-      "papers_new_7d": 8,
+      "papers_last_30d": 30,
+      "papers_new_7d": 6,
       "rows_in_doc": 526
     }
   }
