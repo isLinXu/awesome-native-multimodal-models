@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-12**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-13**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,17 +9,16 @@
 | :-- | --: |
 | 收录论文（全量库） | 2,306 |
 | 文档内可浏览条目 | 2,314 |
-| 近 7 天新发布 | 30 |
+| 近 7 天新发布 | 26 |
 | 跟踪仓库 | 87 |
-| 跟踪仓库总 star | 237,058 |
+| 跟踪仓库总 star | 237,157 |
 
-## 🔢 Image & Video Tokenizers · 近 7 天新发布 3 篇
+## 🔢 Image & Video Tokenizers · 近 7 天新发布 2 篇
 
 - [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316) · `2026-12-10` · score 3.0
 - [Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO](https://arxiv.org/abs/2612.12550) · `2026-12-08` · score 6.0
-- [GVC-LR: Loss-Resilient Generative Video Compression at Ultra-Low Bitrates](https://arxiv.org/abs/2612.08940) · `2026-12-05` · score 3.0
 
-## 🖼️ Unified Understanding + Generation · 近 7 天新发布 7 篇
+## 🖼️ Unified Understanding + Generation · 近 7 天新发布 6 篇
 
 - [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424) · `2026-12-09` · score 7.5
 - [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · `2026-12-09` · score 3.0
@@ -27,14 +26,12 @@
 - [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](https://arxiv.org/abs/2612.10625) · `2026-12-07` · score 6.5
 - [PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training](https://arxiv.org/abs/2612.10676) · `2026-12-07` · score 6.0
 - [Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation](https://arxiv.org/abs/2612.09674) · `2026-12-06` · score 6.0
-- [SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](https://arxiv.org/abs/2612.11830) · `2026-12-05` · score 3.0
 
-## 🌐 Any-to-Any Multimodal · 近 7 天新发布 2 篇
+## 🌐 Any-to-Any Multimodal · 近 7 天新发布 1 篇
 
 - [AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities](https://arxiv.org/abs/2612.10851) · `2026-12-07` · score 6.0
-- [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](https://arxiv.org/abs/2612.09231) · `2026-12-05` · score 6.0
 
-## 🎙️ Omni Models · 近 7 天新发布 12 篇
+## 🎙️ Omni Models · 近 7 天新发布 11 篇
 
 - [Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction](https://arxiv.org/abs/2612.16276) · `2026-12-10` · score 9.0
 - [OmniSG: Omni-modal Scene Graph Parser](https://arxiv.org/abs/2612.16466) · `2026-12-10` · score 6.0
@@ -47,7 +44,6 @@
 - [Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models](https://arxiv.org/abs/2612.10316) · `2026-12-07` · score 4.0
 - [Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge](https://arxiv.org/abs/2612.12641) · `2026-12-07` · score 3.5
 - [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](https://arxiv.org/abs/2612.09747) · `2026-12-06` · score 8.0
-- [Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models](https://arxiv.org/abs/2612.08495) · `2026-12-05` · score 4.0
 
 ## 🧠 Pretraining Foundations · 近 7 天新发布 6 篇
 
@@ -62,13 +58,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,248 | +353 | — | unified-ug |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,328 | +201 | +616 | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,741 | +68 | +246 | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,303 | +64 | +212 | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,727 | +34 | +128 | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,247 | +26 | +111 | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,326 | +24 | +126 | pretraining |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,199 | +23 | +296 | omni |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,841 | +23 | +127 | omni |
-| [**mstar-project/mstar**](https://github.com/mstar-project/mstar) | 132 | +13 | +19 | any-to-any |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,286 | +333 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,352 | +194 | +620 | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,755 | +73 | +254 | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,306 | +60 | +207 | omni |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,253 | +31 | +113 | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,328 | +27 | +120 | pretraining |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,727 | +27 | +124 | pretraining |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,203 | +24 | +291 | omni |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,842 | +19 | +125 | omni |
+| [**mstar-project/mstar**](https://github.com/mstar-project/mstar) | 132 | +12 | +18 | any-to-any |
