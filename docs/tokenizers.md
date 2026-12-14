@@ -53,6 +53,7 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-11 | **Learning Stable Visual Tokens for Predictive Robot Control** | Heeseok Jung, Soo-Kyoung Sohn et al. | Reliable robot control requires anticipating how a visual scene will evolve following an action… | [📄 2612.18040](https://arxiv.org/abs/2612.18040) `cs.CV` |
 | 2026-12-10 | **VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization** | Gayatri Deshmukh, Onkar Susladkar et al. | Medical foundation model (FM) development faces a critical trade-off between semantically align… | [📄 2612.17316](https://arxiv.org/abs/2612.17316) `cs.CV` |
 | 2026-12-08 | **Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO** | Yongqiang Zhang, Qurrat-Ul-Ain Nadeem | In frequency-division duplexing (FDD) multi-user multiple-input multiple-output (MIMO) downlink… | [📄 2612.12550](https://arxiv.org/abs/2612.12550) `cs.IT` |
 | 2026-12-05 | **GVC-LR: Loss-Resilient Generative Video Compression at Ultra-Low Bitrates** | Tianjian Dang, Sixian Wang et al. | Delivering perceptually high-quality real-time video over unreliable networks remains challengi… | [📄 2612.08940](https://arxiv.org/abs/2612.08940) `eess.IV` |

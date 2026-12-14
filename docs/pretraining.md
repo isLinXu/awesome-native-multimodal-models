@@ -48,6 +48,8 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-11 | **Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders** | Vidit Bhatnagar, Jayanta Basak et al. | When a part's exact geometry is not available, because the file is a mesh… | [📄 2612.18818](https://arxiv.org/abs/2612.18818) `cs.CV` |
+| 2026-12-11 | **Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files** | Vidit Bhatnagar, Jayanta Basak et al. | When a part's exact geometry is not available, because the file is a mesh… | [📄 2612.18809](https://arxiv.org/abs/2612.18809) `cs.CV` |
 | 2026-12-10 | **Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space** | Hyunwoo Oh, Si-Woo Kim et al. | Vision--language encoders map images and text onto a unit hypersphere… | [📄 2612.16796](https://arxiv.org/abs/2612.16796) `cs.CV` |
 | 2026-12-09 | **Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models** | Zhiqian Yang, Bowen Wang et al. | Training-free visual token compression enables efficient video understanding with large languag… | [📄 2612.14545](https://arxiv.org/abs/2612.14545) `cs.CV` |
 | 2026-12-09 | **vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms** | Shota Sato, Hajime Kiyama et al. | Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features… | [📄 2612.15175](https://arxiv.org/abs/2612.15175) `cs.CL` |

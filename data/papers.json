@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:43:12Z",
+  "updated": "2026-12-14T16:00:18Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25505,7 +25505,7 @@
         "unified-ug"
       ],
       "score": 6.0,
-      "primary_category": "cs.CV",
+      "primary_category": "",
       "first_seen": "2026-12-08"
     },
     "2612.11830": {
@@ -25683,6 +25683,61 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-10"
+    },
+    "2612.18040": {
+      "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18040",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.18207": {
+      "title": "MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18207",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.03282": {
+      "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03282",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.5,
+      "primary_category": "",
+      "first_seen": "2026-12-02"
+    },
+    "2612.18818": {
+      "title": "Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18818",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
+    },
+    "2612.18809": {
+      "title": "Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18809",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-11"
     }
   }
 }
