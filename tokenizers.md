@@ -53,6 +53,10 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-11 | **Learning Stable Visual Tokens for Predictive Robot Control** | Heeseok Jung, Soo-Kyoung Sohn et al. | Reliable robot control requires anticipating how a visual scene will evolve following an action… | [📄 2612.18040](https://arxiv.org/abs/2612.18040) `cs.CV` |
+| 2026-12-10 | **VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization** | Gayatri Deshmukh, Onkar Susladkar et al. | Medical foundation model (FM) development faces a critical trade-off between semantically align… | [📄 2612.17316](https://arxiv.org/abs/2612.17316) `cs.CV` |
+| 2026-12-08 | **Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO** | Yongqiang Zhang, Qurrat-Ul-Ain Nadeem | In frequency-division duplexing (FDD) multi-user multiple-input multiple-output (MIMO) downlink… | [📄 2612.12550](https://arxiv.org/abs/2612.12550) `cs.IT` |
+| 2026-12-05 | **GVC-LR: Loss-Resilient Generative Video Compression at Ultra-Low Bitrates** | Tianjian Dang, Sixian Wang et al. | Delivering perceptually high-quality real-time video over unreliable networks remains challengi… | [📄 2612.08940](https://arxiv.org/abs/2612.08940) `eess.IV` |
 | 2026-12-03 | **ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?** | Yusuf Dalva, Arpit Bansal et al. | Training generative vision models natively across multiple resolutions and aspect ratios is cos… | [📄 2612.06314](https://arxiv.org/abs/2612.06314) `cs.CV` |
 | 2026-12-03 | **Efficient Generative Video Compression with Causal Latent Modeling** | Chuqin Zhou, Xiaoyue Ling et al. | Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventio… | [📄 2612.05520](https://arxiv.org/abs/2612.05520) `cs.CV` |
 | 2026-12-01 | **SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders** | Fahad Ahmad, Peter Eisert et al. | Co-speech gestures are essential for expressive virtual humans… | [📄 2612.02230](https://arxiv.org/abs/2612.02230) `cs.CV` |
