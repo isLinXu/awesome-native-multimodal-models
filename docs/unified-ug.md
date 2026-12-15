@@ -57,6 +57,9 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-14 | **Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices** | Xinrui Liu, Hongchen Cao et al. | Guaranteeing strict Service-Level Agreements (SLAs) under resource-constrained cloud environmen… | [📄 2612.21591](https://arxiv.org/abs/2612.21591) `cs.NI` |
+| 2026-12-12 | **ToTo: Token Topology Evolution for Unified Multimodal Personalization** | Lidong Xie, Fumin Cai et al. | Unified multimodal models provide a promising foundation for personalized understanding (U) and… | [📄 2612.19949](https://arxiv.org/abs/2612.19949) `cs.CV` |
+| 2026-12-12 | **Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation** | Mohamed Mahmoud, Ahmed Osman et al. | Multimodal models can improve by combining modalities… | [📄 2612.19794](https://arxiv.org/abs/2612.19794) `cs.CV` |
 | 2026-12-11 | **MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction** | Yifan Wu, Boran Wang et al. | To enable scalable embodied AI and human-centric learning… | [📄 2612.18207](https://arxiv.org/abs/2612.18207) `cs.CV` |
 | 2026-12-09 | **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** | Zekai Zhang, Yanran Zhang et al. | Language conveys meaning through characters, images and videos capture appearance and motion in… | [📄 2612.15631](https://arxiv.org/abs/2612.15631) `cs.AI` [💻](https://github.com/QwenLM/Qwen-SVG) |
 | 2026-12-09 | **OmniSyntax: Code as a Unified Multimodal Representation for Agents** | Yuanhao Ban, Hengguang Zhou et al. | Multimodal models typically require a dedicated encoder and alignment training for each new mod… | [📄 2612.15424](https://arxiv.org/abs/2612.15424) `cs.LG` |

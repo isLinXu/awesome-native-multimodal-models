@@ -48,6 +48,9 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-14 | **LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders** | Francesco Gentile, Francesco Tonini et al. | Concept localization aims to identify where a vision encoder implements a target concept… | [📄 2612.22145](https://arxiv.org/abs/2612.22145) `cs.CV` |
+| 2026-12-13 | **Domain-Specific Robustness Evaluation of Vision-Language Models** | Mario Koddenbrock, Rudolf Hoffmann et al. | Robustness evaluation of computer vision and vision-language models (VLMs) remains a critical c… | [📄 2612.20727](https://arxiv.org/abs/2612.20727) `cs.CV` |
+| 2026-12-13 | **Accuracy Is Not a Threshold: Image-Text Matching Decisions on Retrieved Pairs** | Ivana Beňová, Michal Gregor et al. | Vision--language models (VLMs) are commonly evaluated with image--text matching (ITM) benchmark… | [📄 2612.20600](https://arxiv.org/abs/2612.20600) `cs.CV` |
 | 2026-12-11 | **Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders** | Vidit Bhatnagar, Jayanta Basak et al. | When a part's exact geometry is not available, because the file is a mesh… | [📄 2612.18818](https://arxiv.org/abs/2612.18818) `cs.CV` |
 | 2026-12-11 | **Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files** | Vidit Bhatnagar, Jayanta Basak et al. | When a part's exact geometry is not available, because the file is a mesh… | [📄 2612.18809](https://arxiv.org/abs/2612.18809) `cs.CV` |
 | 2026-12-10 | **Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space** | Hyunwoo Oh, Si-Woo Kim et al. | Vision--language encoders map images and text onto a unit hypersphere… | [📄 2612.16796](https://arxiv.org/abs/2612.16796) `cs.CV` |
