@@ -57,6 +57,9 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards** | Viet Nguyen, Chi Tran et al. | Unified multimodal models (UMMs) integrate multimodal understanding and image generation within… | [📄 2612.25141](https://arxiv.org/abs/2612.25141) `cs.CV` |
+| 2026-12-15 | **Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning** | Haoyu Guo, Zeren Chen et al. | Multi-view spatial reasoning requires integrating partial observations of a scene and interpret… | [📄 2612.23932](https://arxiv.org/abs/2612.23932) `cs.CV` |
+| 2026-12-15 | **EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction** | Jingyang Ke, You Zhang et al. | Understanding and anticipating human motion from egocentric observations is a key task for proa… | [📄 2612.24441](https://arxiv.org/abs/2612.24441) `cs.CV` |
 | 2026-12-14 | **Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices** | Xinrui Liu, Hongchen Cao et al. | Guaranteeing strict Service-Level Agreements (SLAs) under resource-constrained cloud environmen… | [📄 2612.21591](https://arxiv.org/abs/2612.21591) `cs.NI` |
 | 2026-12-12 | **ToTo: Token Topology Evolution for Unified Multimodal Personalization** | Lidong Xie, Fumin Cai et al. | Unified multimodal models provide a promising foundation for personalized understanding (U) and… | [📄 2612.19949](https://arxiv.org/abs/2612.19949) `cs.CV` |
 | 2026-12-12 | **Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation** | Mohamed Mahmoud, Ahmed Osman et al. | Multimodal models can improve by combining modalities… | [📄 2612.19794](https://arxiv.org/abs/2612.19794) `cs.CV` |

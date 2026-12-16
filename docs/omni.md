@@ -41,6 +41,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-15 | **TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding** | Kaichen Zhang, Wei Liu et al. | Offline video understanding and streaming interaction require broad temporal coverage… | [📄 2612.24502](https://arxiv.org/abs/2612.24502) `cs.CV` [💻](https://github.com/kcz358/TileStream) |
+| 2026-12-15 | **Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry** | Haochen Luo Qi Liu | Audio language models can now name single musical notes and tell which of two notes is higher… | [📄 2612.25128](https://arxiv.org/abs/2612.25128) `cs.SD` |
+| 2026-12-15 | **UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction** | Weisong Liu, Zheng Chang et al. | Streaming video interaction requires a model to keep perceiving an evolving video while decidin… | [📄 2612.24193](https://arxiv.org/abs/2612.24193) `cs.CV` |
 | 2026-12-14 | **Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones** | Hailong Zou, Kaiwen Lin et al. | Smartphones are ubiquitous interfaces for everyday human-computer interaction… | [📄 2612.21977](https://arxiv.org/abs/2612.21977) `cs.AR` |
 | 2026-12-13 | **VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration** | Yuk Kwan Chong, Weihao Gao et al. | Real-world understanding, reasoning, and control require models to track fine-grained visual an… | [📄 2612.20632](https://arxiv.org/abs/2612.20632) `cs.CV` |
 | 2026-12-13 | **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment** | Hong-Yun Lin | Rationale-generating scorers promise spoken language assessment (SLA) that explains itself… | [📄 2612.20992](https://arxiv.org/abs/2612.20992) `eess.AS` |

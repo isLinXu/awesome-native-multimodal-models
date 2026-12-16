@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:36:11Z",
+  "updated": "2026-12-16T12:41:42Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -24849,7 +24849,7 @@
       "first_seen": "2026-11-30"
     },
     "2611.38477": {
-      "title": "Robust Multimodal mmWave Beam Prediction under Sensor Degradation",
+      "title": "Lightweight and Robust Multimodal mmWave Beam Prediction under Sensor Degradation",
       "published": "2026-11-28",
       "url": "https://arxiv.org/abs/2611.38477",
       "categories": [
@@ -25422,13 +25422,13 @@
     },
     "2612.11004": {
       "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "published": "2026-12-07",
+      "published": "2026-12-15",
       "url": "https://arxiv.org/abs/2612.11004",
       "categories": [
         "omni"
       ],
       "score": 7.0,
-      "primary_category": "cs.CL",
+      "primary_category": "",
       "first_seen": "2026-12-07"
     },
     "2612.11226": {
@@ -25892,6 +25892,94 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-13"
+    },
+    "2612.24132": {
+      "title": "Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24132",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.25141": {
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25141",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.23932": {
+      "title": "Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23932",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.24441": {
+      "title": "EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24441",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.24502": {
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24502",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.25128": {
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25128",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-15"
+    },
+    "2612.24193": {
+      "title": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24193",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.24257": {
+      "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24257",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-15"
     }
   }
 }
