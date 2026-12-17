@@ -57,6 +57,8 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-16 | **MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids** | Tianyu Xiong, Yi Lu et al. | Scaling humanoid control requires executable motion across diverse inputs and robot morphologie… | [📄 2612.26521](https://arxiv.org/abs/2612.26521) `cs.RO` |
+| 2026-12-16 | **Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing** | Junsong Zhang, Ziyang Wang et al. | Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible… | [📄 2612.26249](https://arxiv.org/abs/2612.26249) [💻](https://github.com/iuiuJaon/Lorikeet) 🤗 |
 | 2026-12-15 | **SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards** | Viet Nguyen, Chi Tran et al. | Unified multimodal models (UMMs) integrate multimodal understanding and image generation within… | [📄 2612.25141](https://arxiv.org/abs/2612.25141) `cs.CV` |
 | 2026-12-15 | **Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning** | Haoyu Guo, Zeren Chen et al. | Multi-view spatial reasoning requires integrating partial observations of a scene and interpret… | [📄 2612.23932](https://arxiv.org/abs/2612.23932) `cs.CV` |
 | 2026-12-15 | **EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction** | Jingyang Ke, You Zhang et al. | Understanding and anticipating human motion from egocentric observations is a key task for proa… | [📄 2612.24441](https://arxiv.org/abs/2612.24441) `cs.CV` |

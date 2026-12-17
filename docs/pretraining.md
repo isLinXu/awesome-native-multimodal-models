@@ -48,6 +48,7 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-16 | **ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation** | Junhao Peng, Jun Shi et al. | Computational pathology requires isolating query-specific cell nuclei -- e.g… | [📄 2612.25777](https://arxiv.org/abs/2612.25777) `cs.CV` |
 | 2026-12-15 | **Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings** | Tim Yu, Lin Xuhan et al. | Explicit visual subgoal conditioning improves multi-stage vision-language-action (VLA) manipula… | [📄 2612.24257](https://arxiv.org/abs/2612.24257) `cs.RO` |
 | 2026-12-14 | **LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders** | Francesco Gentile, Francesco Tonini et al. | Concept localization aims to identify where a vision encoder implements a target concept… | [📄 2612.22145](https://arxiv.org/abs/2612.22145) `cs.CV` |
 | 2026-12-13 | **Domain-Specific Robustness Evaluation of Vision-Language Models** | Mario Koddenbrock, Rudolf Hoffmann et al. | Robustness evaluation of computer vision and vision-language models (VLMs) remains a critical c… | [📄 2612.20727](https://arxiv.org/abs/2612.20727) `cs.CV` |

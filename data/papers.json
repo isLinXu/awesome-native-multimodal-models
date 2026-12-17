@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:41:42Z",
+  "updated": "2026-12-17T07:31:39Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -25980,6 +25980,83 @@
       "score": 3.0,
       "primary_category": "cs.RO",
       "first_seen": "2026-12-15"
+    },
+    "2612.26521": {
+      "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26521",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-16"
+    },
+    "2612.26249": {
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26249",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "",
+      "first_seen": "2026-12-16"
+    },
+    "2612.25958": {
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25958",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-16"
+    },
+    "2612.27098": {
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-16"
+    },
+    "2612.26796": {
+      "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26796",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-16"
+    },
+    "2612.27068": {
+      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27068",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-16"
+    },
+    "2612.25777": {
+      "title": "ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25777",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-16"
     }
   }
 }
