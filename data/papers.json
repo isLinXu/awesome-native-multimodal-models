@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:31:39Z",
+  "updated": "2026-12-18T06:55:32Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26056,6 +26056,105 @@
       ],
       "score": 3.0,
       "primary_category": "cs.CV",
+      "first_seen": "2026-12-16"
+    },
+    "2612.28624": {
+      "title": "DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28624",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28911": {
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28911",
+      "categories": [
+        "omni"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28599": {
+      "title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28599",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28716": {
+      "title": "TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28716",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.DC",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28714": {
+      "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28714",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.29418": {
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29418",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.28897": {
+      "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28897",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.27858": {
+      "title": "Action-Conditioned Visual Prediction on a Product of Spheres",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27858",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-17"
+    },
+    "2612.27440": {
+      "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27440",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
       "first_seen": "2026-12-16"
     }
   }

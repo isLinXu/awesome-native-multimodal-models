@@ -53,6 +53,7 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-17 | **DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity** | Yik San Cheng, Runkai Zhao et al. | Large-scale calcium imaging reveals the evolving activity of distributed neural populations… | [📄 2612.28624](https://arxiv.org/abs/2612.28624) `cs.CV` |
 | 2026-12-15 | **Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering** | Songjie Wu, Jingru Tan et al. | Autoregressive (AR) models have emerged as a unified framework for vision-language understandin… | [📄 2612.24132](https://arxiv.org/abs/2612.24132) `cs.CV` |
 | 2026-12-13 | **DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding** | Xikang Guan, Zheng Gu et al. | A visual tokenizer plays a critical role in modern generative pipelines… | [📄 2612.20848](https://arxiv.org/abs/2612.20848) `cs.CV` |
 | 2026-12-11 | **Learning Stable Visual Tokens for Predictive Robot Control** | Heeseok Jung, Soo-Kyoung Sohn et al. | Reliable robot control requires anticipating how a visual scene will evolve following an action… | [📄 2612.18040](https://arxiv.org/abs/2612.18040) `cs.CV` |
