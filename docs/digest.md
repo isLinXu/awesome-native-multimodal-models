@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-18**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-19**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,18 +9,17 @@
 | :-- | --: |
 | 收录论文（全量库） | 2,349 |
 | 文档内可浏览条目 | 2,357 |
-| 近 7 天新发布 | 39 |
+| 近 7 天新发布 | 35 |
 | 跟踪仓库 | 89 |
-| 跟踪仓库总 star | 237,847 |
+| 跟踪仓库总 star | 237,859 |
 
-## 🔢 Image & Video Tokenizers · 近 7 天新发布 4 篇
+## 🔢 Image & Video Tokenizers · 近 7 天新发布 3 篇
 
 - [DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity](https://arxiv.org/abs/2612.28624) · `2026-12-17` · score 3.0
 - [Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering](https://arxiv.org/abs/2612.24132) · `2026-12-15` · score 4.5
 - [DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding](https://arxiv.org/abs/2612.20848) · `2026-12-13` · score 6.0
-- [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040) · `2026-12-11` · score 4.0
 
-## 🖼️ Unified Understanding + Generation · 近 7 天新发布 9 篇
+## 🖼️ Unified Understanding + Generation · 近 7 天新发布 8 篇
 
 - [MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids](https://arxiv.org/abs/2612.26521) · `2026-12-16` · score 6.0
 - [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) · `2026-12-16` · score 6.0
@@ -30,7 +29,6 @@
 - [Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices](https://arxiv.org/abs/2612.21591) · `2026-12-14` · score 6.0
 - [ToTo: Token Topology Evolution for Unified Multimodal Personalization](https://arxiv.org/abs/2612.19949) · `2026-12-12` · score 6.0
 - [Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation](https://arxiv.org/abs/2612.19794) · `2026-12-12` · score 3.0
-- [MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207) · `2026-12-11` · score 6.0
 
 ## 🌐 Any-to-Any Multimodal · 近 7 天新发布 0 篇
 
@@ -52,7 +50,7 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 - [VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration](https://arxiv.org/abs/2612.20632) · `2026-12-13` · score 6.5
 - …… 另有 2 篇，见 [docs/omni.md](omni.md)
 
-## 🧠 Pretraining Foundations · 近 7 天新发布 12 篇
+## 🧠 Pretraining Foundations · 近 7 天新发布 10 篇
 
 - [Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714) · `2026-12-17` · score 6.5
 - [HierGeo: Place-Aware Image-Text Retrieval for Earth Observation](https://arxiv.org/abs/2612.29418) · `2026-12-17` · score 4.5
@@ -64,20 +62,18 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 - [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) · `2026-12-14` · score 3.0
 - [Domain-Specific Robustness Evaluation of Vision-Language Models](https://arxiv.org/abs/2612.20727) · `2026-12-13` · score 6.0
 - [Accuracy Is Not a Threshold: Image-Text Matching Decisions on Retrieved Pairs](https://arxiv.org/abs/2612.20600) · `2026-12-13` · score 3.0
-- [Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders](https://arxiv.org/abs/2612.18818) · `2026-12-11` · score 3.0
-- [Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files](https://arxiv.org/abs/2612.18809) · `2026-12-11` · score 3.0
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,311 | +105 | — | unified-ug |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,371 | +77 | +548 | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,806 | +72 | +262 | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,336 | +39 | +214 | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,347 | +27 | +117 | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,271 | +26 | +106 | omni |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,857 | +18 | +118 | omni |
-| [**NVlabs/Eagle**](https://github.com/NVlabs/Eagle) | 3,904 | +13 | +48 | pretraining |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,736 | +12 | +112 | pretraining |
-| [**gokayfem/awesome-vlm-architectures**](https://github.com/gokayfem/awesome-vlm-architectures) | 1,383 | +8 | +14 | pretraining |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,813 | +72 | +263 | omni |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,312 | +64 | — | unified-ug |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,386 | +58 | +542 | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,340 | +37 | +216 | omni |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,274 | +27 | +108 | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,352 | +26 | +112 | pretraining |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,857 | +16 | +115 | omni |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,738 | +11 | +107 | pretraining |
+| [**NVlabs/Eagle**](https://github.com/NVlabs/Eagle) | 3,903 | +11 | +44 | pretraining |
+| [**OpenBMB/MiniCPM-o-Demo**](https://github.com/OpenBMB/MiniCPM-o-Demo) | 452 | +8 | +17 | omni |
