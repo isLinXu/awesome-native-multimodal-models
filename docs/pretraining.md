@@ -48,6 +48,7 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-18 | **One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding** | Yifei Sun, Haibo Jin et al. | Vision-Language Pretraining (VLP) has emerged as a powerful paradigm for medical image understa… | [📄 2612.30409](https://arxiv.org/abs/2612.30409) `cs.CV` |
 | 2026-12-17 | **Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models** | Marc Lafon, Elias Ramzi et al. | Large-scale vision-language pretraining strongly benefits from data filtering… | [📄 2612.28714](https://arxiv.org/abs/2612.28714) `cs.CV` |
 | 2026-12-17 | **HierGeo: Place-Aware Image-Text Retrieval for Earth Observation** | Shubham Patle, Muhammad Zaigham Zaheer et al. | Earth observation (EO) vision-language models have grown in popularity… | [📄 2612.29418](https://arxiv.org/abs/2612.29418) `cs.CV` |
 | 2026-12-17 | **UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions** | Nicholas Waltz, Robbie Coomber et al. | Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representati… | [📄 2612.28897](https://arxiv.org/abs/2612.28897) `cs.CV` |

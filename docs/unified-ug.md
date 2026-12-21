@@ -57,6 +57,8 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-18 | **PITA: Unified Multimodal Flow Modeling in Raw Pixel Space** | Yi Zhang, Run Luo et al. | Unified continuous multimodal flows model images and text inside a single flow-matching Transfo… | [📄 2612.30448](https://arxiv.org/abs/2612.30448) `cs.CV` [💻](https://github.com/yizhangagi/PITA) |
+| 2026-12-18 | **Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation** | Yu Zhang, Jialei Zhou et al. | Unified multimodal diffusion models (UMDMs) have been advancing rapidly… | [📄 2612.30338](https://arxiv.org/abs/2612.30338) `cs.CV` |
 | 2026-12-16 | **MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids** | Tianyu Xiong, Yi Lu et al. | Scaling humanoid control requires executable motion across diverse inputs and robot morphologie… | [📄 2612.26521](https://arxiv.org/abs/2612.26521) `cs.RO` |
 | 2026-12-16 | **Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing** | Junsong Zhang, Ziyang Wang et al. | Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible… | [📄 2612.26249](https://arxiv.org/abs/2612.26249) [💻](https://github.com/iuiuJaon/Lorikeet) 🤗 |
 | 2026-12-15 | **SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards** | Viet Nguyen, Chi Tran et al. | Unified multimodal models (UMMs) integrate multimodal understanding and image generation within… | [📄 2612.25141](https://arxiv.org/abs/2612.25141) `cs.CV` |

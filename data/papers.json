@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:47:56Z",
+  "updated": "2026-12-21T07:32:58Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26156,6 +26156,94 @@
       "score": 4.0,
       "primary_category": "cs.RO",
       "first_seen": "2026-12-16"
+    },
+    "2612.30152": {
+      "title": "Generative Routing Networks for Image Tokenization and Generation",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30152",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30448": {
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30448",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30338": {
+      "title": "Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30338",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30684": {
+      "title": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30684",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30159": {
+      "title": "BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30159",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.NI",
+      "first_seen": "2026-12-18"
+    },
+    "2612.31221": {
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31221",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30247": {
+      "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30247",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-18"
+    },
+    "2612.30409": {
+      "title": "One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30409",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-18"
     }
   }
 }
