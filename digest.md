@@ -1,72 +1,78 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-14**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-21**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
 
 | 指标 | 数值 |
 | :-- | --: |
-| 收录论文（全量库） | 2,311 |
-| 文档内可浏览条目 | 2,319 |
-| 近 7 天新发布 | 28 |
-| 跟踪仓库 | 87 |
-| 跟踪仓库总 star | 237,237 |
+| 收录论文（全量库） | 2,357 |
+| 文档内可浏览条目 | 2,365 |
+| 近 7 天新发布 | 35 |
+| 跟踪仓库 | 90 |
+| 跟踪仓库总 star | 240,538 |
 
 ## 🔢 Image & Video Tokenizers · 近 7 天新发布 3 篇
 
-- [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040) · `2026-12-11` · score 4.0
-- [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316) · `2026-12-10` · score 3.0
-- [Task-Oriented Feedback and 3GPP Codebook-Based Precoding for FDD Multi-User MIMO](https://arxiv.org/abs/2612.12550) · `2026-12-08` · score 6.0
+- [Generative Routing Networks for Image Tokenization and Generation](https://arxiv.org/abs/2612.30152) · `2026-12-18` · score 3.0
+- [DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity](https://arxiv.org/abs/2612.28624) · `2026-12-17` · score 3.0
+- [Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering](https://arxiv.org/abs/2612.24132) · `2026-12-15` · score 4.5
 
-## 🖼️ Unified Understanding + Generation · 近 7 天新发布 6 篇
+## 🖼️ Unified Understanding + Generation · 近 7 天新发布 8 篇
 
-- [MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207) · `2026-12-11` · score 6.0
-- [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424) · `2026-12-09` · score 7.5
-- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · `2026-12-09` · score 3.0
-- [JanusWorld: Your World Generator is Also a World Memorizer](https://arxiv.org/abs/2612.13205) · `2026-12-08` · score 6.0
-- [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](https://arxiv.org/abs/2612.10625) · `2026-12-07` · score 6.5
-- [PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training](https://arxiv.org/abs/2612.10676) · `2026-12-07` · score 6.0
+- [PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://arxiv.org/abs/2612.30448) · `2026-12-18` · score 7.0
+- [Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation](https://arxiv.org/abs/2612.30338) · `2026-12-18` · score 4.0
+- [MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids](https://arxiv.org/abs/2612.26521) · `2026-12-16` · score 6.0
+- [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) · `2026-12-16` · score 6.0
+- [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](https://arxiv.org/abs/2612.25141) · `2026-12-15` · score 12.5
+- [Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning](https://arxiv.org/abs/2612.23932) · `2026-12-15` · score 6.0
+- [EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction](https://arxiv.org/abs/2612.24441) · `2026-12-15` · score 3.0
+- [Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices](https://arxiv.org/abs/2612.21591) · `2026-12-14` · score 6.0
 
-## 🌐 Any-to-Any Multimodal · 近 7 天新发布 1 篇
+## 🌐 Any-to-Any Multimodal · 近 7 天新发布 0 篇
 
-- [AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities](https://arxiv.org/abs/2612.10851) · `2026-12-07` · score 6.0
+_本周没有新发布的命中论文，赛道可能进入平台期，或关键词需要补充。_
 
-## 🎙️ Omni Models · 近 7 天新发布 10 篇
+## 🎙️ Omni Models · 近 7 天新发布 15 篇
 
-- [Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction](https://arxiv.org/abs/2612.16276) · `2026-12-10` · score 9.0
-- [OmniSG: Omni-modal Scene Graph Parser](https://arxiv.org/abs/2612.16466) · `2026-12-10` · score 6.0
-- [Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents](https://arxiv.org/abs/2612.17231) · `2026-12-10` · score 3.0
-- [DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks](https://arxiv.org/abs/2612.14354) · `2026-12-09` · score 7.5
-- [Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction](https://arxiv.org/abs/2612.14553) · `2026-12-09` · score 3.0
-- [Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://arxiv.org/abs/2612.12517) · `2026-12-08` · score 7.5
-- [AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](https://arxiv.org/abs/2612.11004) · `2026-12-07` · score 7.0
-- [ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction](https://arxiv.org/abs/2612.11226) · `2026-12-07` · score 5.5
-- [Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models](https://arxiv.org/abs/2612.10316) · `2026-12-07` · score 4.0
-- [Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge](https://arxiv.org/abs/2612.12641) · `2026-12-07` · score 3.5
+- [OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos](https://arxiv.org/abs/2612.30684) · `2026-12-18` · score 7.0
+- [BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs](https://arxiv.org/abs/2612.30159) · `2026-12-18` · score 6.5
+- [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221) · `2026-12-18` · score 3.5
+- [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](https://arxiv.org/abs/2612.30247) · `2026-12-18` · score 3.0
+- [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) · `2026-12-17` · score 13.0
+- [What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories](https://arxiv.org/abs/2612.28599) · `2026-12-17` · score 4.0
+- [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) · `2026-12-17` · score 3.0
+- [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) · `2026-12-16` · score 6.5
+- [Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098) · `2026-12-16` · score 6.0
+- [Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](https://arxiv.org/abs/2612.26796) · `2026-12-16` · score 4.5
+- [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068) · `2026-12-16` · score 3.0
+- [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) · `2026-12-15` · score 7.5
+- …… 另有 3 篇，见 [docs/omni.md](omni.md)
 
-## 🧠 Pretraining Foundations · 近 7 天新发布 8 篇
+## 🧠 Pretraining Foundations · 近 7 天新发布 9 篇
 
-- [Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders](https://arxiv.org/abs/2612.18818) · `2026-12-11` · score 3.0
-- [Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files](https://arxiv.org/abs/2612.18809) · `2026-12-11` · score 3.0
-- [Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space](https://arxiv.org/abs/2612.16796) · `2026-12-10` · score 3.0
-- [Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models](https://arxiv.org/abs/2612.14545) · `2026-12-09` · score 3.0
-- [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) · `2026-12-09` · score 3.0
-- [PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory](https://arxiv.org/abs/2612.14088) · `2026-12-08` · score 9.0
-- [Evaluating ImageNet Xception and Radial Fourier Features alongside Frozen CLIP for Deepfake Detection](https://arxiv.org/abs/2612.12587) · `2026-12-08` · score 3.0
-- [FBD-CLIP: Discriminative Alignment via Foreground-Background Collaborative Decomposition for Long-Text CLIP Fine-Tuning](https://arxiv.org/abs/2612.10258) · `2026-12-07` · score 3.0
+- [One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding](https://arxiv.org/abs/2612.30409) · `2026-12-18` · score 7.0
+- [Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714) · `2026-12-17` · score 6.5
+- [HierGeo: Place-Aware Image-Text Retrieval for Earth Observation](https://arxiv.org/abs/2612.29418) · `2026-12-17` · score 4.5
+- [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897) · `2026-12-17` · score 3.0
+- [Action-Conditioned Visual Prediction on a Product of Spheres](https://arxiv.org/abs/2612.27858) · `2026-12-17` · score 3.0
+- [Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation](https://arxiv.org/abs/2612.27440) · `2026-12-16` · score 4.0
+- [ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation](https://arxiv.org/abs/2612.25777) · `2026-12-16` · score 3.0
+- [Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings](https://arxiv.org/abs/2612.24257) · `2026-12-15` · score 3.0
+- [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) · `2026-12-14` · score 3.0
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,293 | +273 | — | unified-ug |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,391 | +213 | +641 | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,766 | +74 | +257 | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,315 | +57 | +212 | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,728 | +26 | +120 | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,253 | +23 | +106 | omni |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,329 | +23 | +118 | pretraining |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,847 | +21 | +126 | omni |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,205 | +20 | +278 | omni |
-| [**mstar-project/mstar**](https://github.com/mstar-project/mstar) | 132 | +12 | +18 | any-to-any |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,832 | +66 | +275 | omni |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,439 | +48 | +558 | omni |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,285 | +32 | +111 | omni |
+| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,347 | +32 | +210 | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,356 | +27 | +117 | pretraining |
+| [**Tencent/WePocketModel**](https://github.com/Tencent/WePocketModel) | 1,320 | +27 | — | unified-ug |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,744 | +16 | +104 | pretraining |
+| [**OpenBMB/MiniCPM-o-Demo**](https://github.com/OpenBMB/MiniCPM-o-Demo) | 456 | +12 | +21 | omni |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,858 | +11 | +103 | omni |
+| [**gokayfem/awesome-vlm-architectures**](https://github.com/gokayfem/awesome-vlm-architectures) | 1,388 | +11 | +20 | pretraining |

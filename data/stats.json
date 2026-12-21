@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-14T16:03:37Z",
-  "papers_total": 2311,
-  "papers_in_docs": 2319,
-  "papers_new_7d": 28,
-  "papers_last_30d": 140,
-  "repos_total": 87,
-  "repos_stars_total": 237237,
+  "generated_at": "2026-12-21T07:35:33Z",
+  "papers_total": 2357,
+  "papers_in_docs": 2365,
+  "papers_new_7d": 35,
+  "papers_last_30d": 161,
+  "repos_total": 90,
+  "repos_stars_total": 240538,
   "categories": {
     "tokenizers": {
       "name": "Image & Video Tokenizers",
-      "papers": 202,
-      "papers_last_30d": 16,
+      "papers": 206,
+      "papers_last_30d": 17,
       "papers_new_7d": 3,
-      "rows_in_doc": 202
+      "rows_in_doc": 206
     },
     "unified-ug": {
       "name": "Unified Understanding + Generation",
-      "papers": 634,
-      "papers_last_30d": 34,
-      "papers_new_7d": 6,
-      "rows_in_doc": 634
+      "papers": 644,
+      "papers_last_30d": 39,
+      "papers_new_7d": 8,
+      "rows_in_doc": 644
     },
     "any-to-any": {
       "name": "Any-to-Any Multimodal",
       "papers": 148,
-      "papers_last_30d": 8,
-      "papers_new_7d": 1,
+      "papers_last_30d": 6,
+      "papers_new_7d": 0,
       "rows_in_doc": 148
     },
     "omni": {
       "name": "Omni Models",
-      "papers": 807,
-      "papers_last_30d": 52,
-      "papers_new_7d": 10,
-      "rows_in_doc": 807
+      "papers": 828,
+      "papers_last_30d": 63,
+      "papers_new_7d": 15,
+      "rows_in_doc": 828
     },
     "pretraining": {
       "name": "Pretraining Foundations",
-      "papers": 528,
-      "papers_last_30d": 30,
-      "papers_new_7d": 8,
-      "rows_in_doc": 528
+      "papers": 539,
+      "papers_last_30d": 36,
+      "papers_new_7d": 9,
+      "rows_in_doc": 539
     }
   }
 }
