@@ -57,6 +57,9 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-20 | **Mixture of Primitives: Fine-Grained Expert Sharing for Generative Visual Perception in Unified Multimodal Models** | Xiaoran Xu, Xuesong Yang et al. | Unified multimodal models (UMMs) increasingly support dense visual perception through image gen… | [📄 2612.32816](https://arxiv.org/abs/2612.32816) `cs.CV` |
+| 2026-12-20 | **UniCross: Unified Understanding and Generation across Satellite and Street Views** | Zhexiao Xiong, Helen Lei et al. | A model can relate a satellite image to a street-level panorama of the same place in two ways… | [📄 2612.33724](https://arxiv.org/abs/2612.33724) `cs.CV` |
+| 2026-12-20 | **SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models** | SingVL Team, Yichen Bai et al. | General multimodal competence can coexist with weak local perception, temporal reasoning… | [📄 2612.33738](https://arxiv.org/abs/2612.33738) `cs.AI` |
 | 2026-12-18 | **PITA: Unified Multimodal Flow Modeling in Raw Pixel Space** | Yi Zhang, Run Luo et al. | Unified continuous multimodal flows model images and text inside a single flow-matching Transfo… | [📄 2612.30448](https://arxiv.org/abs/2612.30448) `cs.CV` [💻](https://github.com/yizhangagi/PITA) |
 | 2026-12-18 | **Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation** | Yu Zhang, Jialei Zhou et al. | Unified multimodal diffusion models (UMDMs) have been advancing rapidly… | [📄 2612.30338](https://arxiv.org/abs/2612.30338) `cs.CV` |
 | 2026-12-16 | **MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids** | Tianyu Xiong, Yi Lu et al. | Scaling humanoid control requires executable motion across diverse inputs and robot morphologie… | [📄 2612.26521](https://arxiv.org/abs/2612.26521) `cs.RO` |

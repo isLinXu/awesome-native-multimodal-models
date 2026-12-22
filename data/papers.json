@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:32:58Z",
+  "updated": "2026-12-22T07:43:56Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26015,7 +26015,7 @@
       "first_seen": "2026-12-16"
     },
     "2612.27098": {
-      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
       "published": "2026-12-16",
       "url": "https://arxiv.org/abs/2612.27098",
       "categories": [
@@ -26244,6 +26244,149 @@
       "score": 7.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-18"
+    },
+    "2612.34467": {
+      "title": "Small Generative Models Learn Better in Latent Coordinates Shaped by Large Ones",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34467",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.32816": {
+      "title": "Mixture of Primitives: Fine-Grained Expert Sharing for Generative Visual Perception in Unified Multimodal Models",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32816",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-20"
+    },
+    "2612.33724": {
+      "title": "UniCross: Unified Understanding and Generation across Satellite and Street Views",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33724",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-20"
+    },
+    "2612.33738": {
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33738",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-20"
+    },
+    "2612.34175": {
+      "title": "Abstention-Aware Veracity Annotation of Multimodal Climate Posts",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34175",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-21"
+    },
+    "2612.33213": {
+      "title": "Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33213",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-20"
+    },
+    "2612.33042": {
+      "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
+      "published": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33042",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-20"
+    },
+    "2612.31986": {
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31986",
+      "categories": [
+        "omni"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-19"
+    },
+    "2612.31981": {
+      "title": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31981",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-19"
+    },
+    "2612.31942": {
+      "title": "When Can a Screen Assistant Act? Scheduling Visual Checks and Report Edits on One GPU",
+      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31942",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.DC",
+      "first_seen": "2026-12-19"
+    },
+    "2612.33841": {
+      "title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33841",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-21"
+    },
+    "2612.34272": {
+      "title": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34272",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "eess.AS",
+      "first_seen": "2026-12-21"
+    },
+    "2612.31376": {
+      "title": "Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.31376",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
     }
   }
 }
