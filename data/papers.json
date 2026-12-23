@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:43:56Z",
+  "updated": "2026-12-23T07:40:09Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26387,6 +26387,171 @@
       "score": 5.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-17"
+    },
+    "2612.36588": {
+      "title": "EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36588",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-22"
+    },
+    "2612.34929": {
+      "title": "UniBraD: A Unified Multimodal Multitask Framework for Non-invasive Brain Decoding",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34929",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35248": {
+      "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35248",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35592": {
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35592",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-21"
+    },
+    "2612.36905": {
+      "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36905",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-22"
+    },
+    "2612.37717": {
+      "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37717",
+      "categories": [
+        "omni"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-22"
+    },
+    "2612.36607": {
+      "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36607",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-22"
+    },
+    "2612.36580": {
+      "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36580",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-22"
+    },
+    "2612.37240": {
+      "title": "dots.scribe Technical Report",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37240",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-22"
+    },
+    "2612.36600": {
+      "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36600",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-22"
+    },
+    "2612.35593": {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "categories": [
+        "omni"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35768": {
+      "title": "Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35768",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35524": {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35017": {
+      "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35017",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-12-21"
+    },
+    "2612.35003": {
+      "title": "SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35003",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
     }
   }
 }
