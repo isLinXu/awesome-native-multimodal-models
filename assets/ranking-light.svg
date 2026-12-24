@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-o</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+180</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+181</text>
 <text x="24" y="109" font-size="12" fill="#0F172A">vllm-project/vllm-omni</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="98" width="461.2" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+103</text>
+<rect x="264" y="98" width="525.5" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+118</text>
 <text x="24" y="139" font-size="12" fill="#0F172A">verl-project/verl-omni</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="128" width="282.1" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+63</text>
+<rect x="264" y="128" width="253.8" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+57</text>
 <text x="24" y="169" font-size="12" fill="#0F172A">dyfcalid/code-any-shape</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="158" width="228.4" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+51</text>
-<text x="24" y="199" font-size="12" fill="#0F172A">Tencent/WePocketModel</text>
+<rect x="264" y="158" width="240.5" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+54</text>
+<text x="24" y="199" font-size="12" fill="#0F172A">redai-studio/Relax</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="188" width="125.4" height="16" rx="5" fill="#FF6B6B"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+28</text>
+<rect x="264" y="188" width="169.2" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+38</text>
 <text x="24" y="229" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-V</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="218" width="120.9" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+27</text>
-<text x="24" y="259" font-size="12" fill="#0F172A">modelscope/ms-swift</text>
+<rect x="264" y="218" width="98.0" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+22</text>
+<text x="24" y="259" font-size="12" fill="#0F172A">MiG-NJU/VITA</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="248" width="107.5" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+24</text>
+<rect x="264" y="248" width="93.5" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+21</text>
 <text x="24" y="289" font-size="12" fill="#0F172A">QwenLM/Qwen3-VL</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="278" width="94.0" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+21</text>
-<text x="24" y="319" font-size="12" fill="#0F172A">MiG-NJU/VITA</text>
+<rect x="264" y="278" width="89.1" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+20</text>
+<text x="24" y="319" font-size="12" fill="#0F172A">modelscope/ms-swift</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="308" width="94.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+21</text>
-<text x="24" y="349" font-size="12" fill="#0F172A">redai-studio/Relax</text>
+<rect x="264" y="308" width="84.6" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+19</text>
+<text x="24" y="349" font-size="12" fill="#0F172A">openai/CLIP</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="338" width="94.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+21</text>
-<text x="24" y="379" font-size="12" fill="#0F172A">openai/CLIP</text>
+<rect x="264" y="338" width="75.7" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+17</text>
+<text x="24" y="379" font-size="12" fill="#0F172A">QwenLM/Qwen3-Omni</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="368" width="89.6" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+20</text>
-<text x="24" y="409" font-size="12" fill="#0F172A">QwenLM/Qwen3-Omni</text>
+<rect x="264" y="368" width="44.5" height="16" rx="5" fill="#A8E6CF"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+10</text>
+<text x="24" y="409" font-size="12" fill="#0F172A">gokayfem/awesome-vlm-architectures</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="398" width="40.3" height="16" rx="5" fill="#A8E6CF"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+9</text>
+<rect x="264" y="398" width="44.5" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+10</text>
 </g>
 </svg>

@@ -57,6 +57,7 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-22 | **The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training** | Nolan Ho, Menghan Zheng | Unified multimodal LLMs share backbone weights across vision, audio… | [📄 2612.39713](https://arxiv.org/abs/2612.39713) `cs.LG` |
 | 2026-12-22 | **EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation** | Wen Yin, Zhan Lu et al. | Affective Image Manipulation (AIM) edits images to evoke intended emotions… | [📄 2612.36588](https://arxiv.org/abs/2612.36588) `cs.CV` |
 | 2026-12-21 | **UniBraD: A Unified Multimodal Multitask Framework for Non-invasive Brain Decoding** | Yulin Zhou, Jintao Guo et al. | Recent progress in vision--language and generative models has substantially accelerated the dev… | [📄 2612.34929](https://arxiv.org/abs/2612.34929) `cs.CV` |
 | 2026-12-21 | **EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience** | Junming Liu, Wentao Wang et al. | Unified multimodal models can learn from tasks, images… | [📄 2612.35248](https://arxiv.org/abs/2612.35248) `cs.AI` |
