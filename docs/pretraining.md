@@ -48,6 +48,7 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection** | Yu Fang, Pan Tao et al. | Pixel-level segmentation delineates rail-surface defects after frame-level screening to estimat… | [📄 2612.40333](https://arxiv.org/abs/2612.40333) `cs.CV` |
 | 2026-12-21 | **SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations** | Klara Janouskova, Zuzana Moravcikova et al. | SEAR-VLM, which turns a pretrained vision-language model (VLM) into a region encoder by conditi… | [📄 2612.35003](https://arxiv.org/abs/2612.35003) `cs.CV` |
 | 2026-12-21 | **Transferring EEG-Aligned Visual Geometry to Unseen Concepts** | Jung-Sun Lee, Ha-Na Jo et al. | Neural supervision can reshape visual representations to align with human neural responses… | [📄 2612.33841](https://arxiv.org/abs/2612.33841) `cs.AI` |
 | 2026-12-21 | **SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment** | Heng-Jui Chang, Kai-Wei Chang et al. | Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or voc… | [📄 2612.34272](https://arxiv.org/abs/2612.34272) `eess.AS` |

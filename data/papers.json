@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:39:42Z",
+  "updated": "2026-12-25T07:51:54Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26607,6 +26607,72 @@
       "score": 3.0,
       "primary_category": "",
       "first_seen": "2026-12-21"
+    },
+    "2612.40543": {
+      "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40543",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40869": {
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40869",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40984": {
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40984",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40574": {
+      "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40574",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40251": {
+      "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40251",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-24"
+    },
+    "2612.40333": {
+      "title": "ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40333",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
     }
   }
 }

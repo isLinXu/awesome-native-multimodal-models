@@ -41,6 +41,11 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-24 | **Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction** | Mengze Hong, Brian Li et al. | Human interaction is inherently streaming and always-on… | [📄 2612.40543](https://arxiv.org/abs/2612.40543) `cs.CL` |
+| 2026-12-24 | **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** | Yuxiao Cheng, Xinxin Song et al. | Full-duplex speech models enable natural voice interaction by listening, speaking… | [📄 2612.40869](https://arxiv.org/abs/2612.40869) `cs.AI` |
+| 2026-12-24 | **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** | Hongyi Fu, Bin Wen et al. | Building a unified critic for omni-modal video generation (multi-shot clips synthesized from te… | [📄 2612.40984](https://arxiv.org/abs/2612.40984) `cs.AI` |
+| 2026-12-24 | **Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen** | Hyeonwoo Jung, Hyunwook Yoon et al. | Video large language models (Video-LLMs) are often used to summarize long lectures… | [📄 2612.40574](https://arxiv.org/abs/2612.40574) `cs.CL` |
+| 2026-12-24 | **InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents** | Yinhong Liu | A real-time omni agent can listen, speak, watch a changing scene and act on it while a user is… | [📄 2612.40251](https://arxiv.org/abs/2612.40251) `cs.AI` |
 | 2026-12-23 | **Imagining: Text-Only Training for Streaming Omni-Modal Interaction** | Haolin He, Zheqi Dai et al. | A streaming omni interaction model (SOIM) processes audio, video, audio-visual… | [📄 2612.38500](https://arxiv.org/abs/2612.38500) `cs.AI` [💻](https://github.com/HarlandZZC/Imagining) |
 | 2026-12-23 | **Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition** | Yuezhang Peng, Hao-Xiang Xu et al. | Large language models have advanced automatic speech recognition (ASR)… | [📄 2612.38649](https://arxiv.org/abs/2612.38649) `cs.CL` |
 | 2026-12-22 | **Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds** | Zhiqi Ai, Han Cheng et al. | Spatial hearing enables embodied agents to recognize what is sounding… | [📄 2612.38003](https://arxiv.org/abs/2612.38003) `cs.CV` |
