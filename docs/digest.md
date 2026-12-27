@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-26**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-27**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -9,9 +9,9 @@
 | :-- | --: |
 | 收录论文（全量库） | 2,396 |
 | 文档内可浏览条目 | 2,404 |
-| 近 7 天新发布 | 38 |
-| 跟踪仓库 | 94 |
-| 跟踪仓库总 star | 268,737 |
+| 近 7 天新发布 | 35 |
+| 跟踪仓库 | 95 |
+| 跟踪仓库总 star | 269,044 |
 
 ## 🔢 Image & Video Tokenizers · 近 7 天新发布 1 篇
 
@@ -32,7 +32,7 @@
 
 - [Evaluating Any-to-Any Instruction Following with Omni-modal Instruction](https://arxiv.org/abs/2612.36905) · `2026-12-22` · score 6.5
 
-## 🎙️ Omni Models · 近 7 天新发布 24 篇
+## 🎙️ Omni Models · 近 7 天新发布 21 篇
 
 - [Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction](https://arxiv.org/abs/2612.40543) · `2026-12-24` · score 7.5
 - [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) · `2026-12-24` · score 6.5
@@ -46,7 +46,7 @@
 - [OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning](https://arxiv.org/abs/2612.36580) · `2026-12-22` · score 6.5
 - [dots.scribe Technical Report](https://arxiv.org/abs/2612.37240) · `2026-12-22` · score 3.5
 - [Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds](https://arxiv.org/abs/2612.38003) · `2026-12-22` · score 3.5
-- …… 另有 12 篇，见 [docs/omni.md](omni.md)
+- …… 另有 9 篇，见 [docs/omni.md](omni.md)
 
 ## 🧠 Pretraining Foundations · 近 7 天新发布 4 篇
 
@@ -59,13 +59,13 @@
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,594 | +208 | +620 | omni |
-| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,867 | +54 | +265 | omni |
-| [**dyfcalid/code-any-shape**](https://github.com/dyfcalid/code-any-shape) | 300 | +47 | — | pretraining |
-| [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | 744 | +45 | +65 | omni |
-| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,758 | +20 | +96 | pretraining |
-| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,369 | +17 | +107 | pretraining |
-| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,288 | +14 | +84 | omni |
-| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,206 | +14 | +158 | omni |
-| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,869 | +12 | +82 | omni |
-| [**modelscope/ms-swift**](https://github.com/modelscope/ms-swift) | 16,351 | +11 | +173 | omni |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,616 | +198 | +629 | omni |
+| [**verl-project/verl-omni**](https://github.com/verl-project/verl-omni) | 1,872 | +47 | +268 | omni |
+| [**redai-studio/Relax**](https://github.com/redai-studio/Relax) | 745 | +45 | +65 | omni |
+| [**dyfcalid/code-any-shape**](https://github.com/dyfcalid/code-any-shape) | 301 | +45 | — | pretraining |
+| [**OpenBMB/MiniCPM-OCR**](https://github.com/OpenBMB/MiniCPM-OCR) | 1,210 | +17 | +158 | omni |
+| [**QwenLM/Qwen3-VL**](https://github.com/QwenLM/Qwen3-VL) | 20,370 | +15 | +102 | pretraining |
+| [**openai/CLIP**](https://github.com/openai/CLIP) | 34,756 | +14 | +87 | pretraining |
+| [**jingyaogong/minimind-o**](https://github.com/jingyaogong/minimind-o) | 2,871 | +14 | +78 | omni |
+| [**OpenBMB/MiniCPM-V**](https://github.com/OpenBMB/MiniCPM-V) | 27,288 | +12 | +80 | omni |
+| [**QwenLM/Qwen3-Omni**](https://github.com/QwenLM/Qwen3-Omni) | 4,152 | +11 | +28 | any-to-any |
