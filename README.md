@@ -21,9 +21,9 @@
 
 | 收录论文 | 近 7 天新论文 | 跟踪仓库 | 累计 star |
 | --: | --: | --: | --: |
-| <!--STATS:papers-->2,396<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+35<!--/STATS:papers_new--> | <!--STATS:repos-->95<!--/STATS:repos--> 个 | <!--STATS:stars-->269,044<!--/STATS:stars--> |
+| <!--STATS:papers-->2,396<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+30<!--/STATS:papers_new--> | <!--STATS:repos-->96<!--/STATS:repos--> 个 | <!--STATS:stars-->269,243<!--/STATS:stars--> |
 
-> 最后自动更新：<!--STATS:updated-->2026-12-27<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-12-28<!--/STATS:updated-->
 
 🔗 **相关仓库：**
 [Awesome-Unified-Multimodal-Models](https://github.com/AIDC-AI/Awesome-Unified-Multimodal-Models) ·
