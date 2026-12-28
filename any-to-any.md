@@ -40,6 +40,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-22 | **Evaluating Any-to-Any Instruction Following with Omni-modal Instruction** | Joonki Min, Hyungwook Choi et al. | Any-to-any models are expected to follow user instructions and respond in multiple modalities… | [📄 2612.36905](https://arxiv.org/abs/2612.36905) `cs.AI` |
 | 2026-12-07 | **AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities** | Guangyuan Li, Hongze Song et al. | Clinical data are rarely complete across modalities… | [📄 2612.10851](https://arxiv.org/abs/2612.10851) `cs.CV` |
 | 2026-12-05 | **OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling** | Jason Toskov, Oriol Barbany et al. | The physical world is spatially three-dimensional… | [📄 2612.09231](https://arxiv.org/abs/2612.09231) `cs.CV` |
 | 2026-12-03 | **FAR-1: a robotics-native omni-model** | FAR Technical Staff | FAR-1, a state-of-the-art foundation model for robotics and physical intelligence… | [📄 2612.06623](https://arxiv.org/abs/2612.06623) `cs.CV` |
