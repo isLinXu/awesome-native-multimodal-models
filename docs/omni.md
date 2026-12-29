@@ -41,6 +41,9 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-28 | **Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation** | Mikhail Seleznyov, Gleb Knyshev et al. | Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned lar… | [📄 2612.44868](https://arxiv.org/abs/2612.44868) `cs.CL` |
+| 2026-12-26 | **Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs** | Kyeongyoon Lee, Soohwan So et al. | Token pruning speeds up omni-modal large language models by compressing their long audio and vi… | [📄 2612.42553](https://arxiv.org/abs/2612.42553) `cs.MM` |
+| 2026-12-25 | **A language model for eliciting evidence and identifying core concerns in depression counselling** | Jiaxiang Liu, Dixuan Zhang et al. | In depression counselling, clients often reveal their difficulties gradually… | [📄 2612.41898](https://arxiv.org/abs/2612.41898) `cs.CL` |
 | 2026-12-24 | **Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction** | Mengze Hong, Brian Li et al. | Human interaction is inherently streaming and always-on… | [📄 2612.40543](https://arxiv.org/abs/2612.40543) `cs.CL` |
 | 2026-12-24 | **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** | Yuxiao Cheng, Xinxin Song et al. | Full-duplex speech models enable natural voice interaction by listening, speaking… | [📄 2612.40869](https://arxiv.org/abs/2612.40869) `cs.AI` |
 | 2026-12-24 | **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** | Hongyi Fu, Bin Wen et al. | Building a unified critic for omni-modal video generation (multi-shot clips synthesized from te… | [📄 2612.40984](https://arxiv.org/abs/2612.40984) `cs.AI` |

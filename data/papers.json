@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:30:33Z",
+  "updated": "2026-12-29T08:37:40Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26673,6 +26673,94 @@
       "score": 4.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-24"
+    },
+    "2612.44874": {
+      "title": "DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44874",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 5.0,
+      "primary_category": "eess.IV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.44315": {
+      "title": "Manipulable Visual Tokens for Multimodal Language Models",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44315",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.24909": {
+      "title": "A foundation model of visual brain activity across modalities and species",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24909",
+      "categories": [
+        "any-to-any"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-15"
+    },
+    "2612.44868": {
+      "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44868",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-28"
+    },
+    "2612.42553": {
+      "title": "Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42553",
+      "categories": [
+        "omni"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-12-26"
+    },
+    "2612.41898": {
+      "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41898",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-25"
+    },
+    "2612.42588": {
+      "title": "Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation",
+      "published": "2026-12-26",
+      "url": "https://arxiv.org/abs/2612.42588",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-26"
+    },
+    "2612.41613": {
+      "title": "Understanding Visual Representations for Attribute Alignment",
+      "published": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41613",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-25"
     }
   }
 }

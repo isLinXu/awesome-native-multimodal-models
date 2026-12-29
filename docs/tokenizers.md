@@ -53,6 +53,8 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-28 | **DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics** | Tal Grutman, Tali Ilovitsh | Generative models exhibit limited performance in ultrasound imaging… | [📄 2612.44874](https://arxiv.org/abs/2612.44874) `eess.IV` |
+| 2026-12-28 | **Manipulable Visual Tokens for Multimodal Language Models** | Ziyue Zeng, Yiyan Wang et al. | A visual plan is useful only if a model can act on its own marks… | [📄 2612.44315](https://arxiv.org/abs/2612.44315) `cs.CV` |
 | 2026-12-21 | **Small Generative Models Learn Better in Latent Coordinates Shaped by Large Ones** | Shiyu Chen, Jinjia Zhou | A frozen visual tokenizer often serves generative models of different sizes… | [📄 2612.34467](https://arxiv.org/abs/2612.34467) `cs.CV` |
 | 2026-12-18 | **Generative Routing Networks for Image Tokenization and Generation** | Wei Zhang, Zhibin Zhang et al. | Discrete visual tokenizers typically supply quantized features at the decoder input… | [📄 2612.30152](https://arxiv.org/abs/2612.30152) `cs.CV` |
 | 2026-12-17 | **DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity** | Yik San Cheng, Runkai Zhao et al. | Large-scale calcium imaging reveals the evolving activity of distributed neural populations… | [📄 2612.28624](https://arxiv.org/abs/2612.28624) `cs.CV` |
