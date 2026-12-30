@@ -53,6 +53,9 @@ Native multimodal 的定义里有一条是 **unified tokenization**。如果图�
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization** | Wenxin Li, Anzhe Jiang et al. | Scaling discrete visual tokenizers to $2^b$ states from $b$ bits/token trades off memory compac… | [📄 2612.46560](https://arxiv.org/abs/2612.46560) `cs.LG` |
+| 2026-12-29 | **Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft** | Hang Yin, Zongwei Huo et al. | Minecraft game agents must understand how their actions change the scene and respond with low l… | [📄 2612.46165](https://arxiv.org/abs/2612.46165) `cs.CV` |
+| 2026-12-29 | **ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling** | Shubin Chen, Zhiyuan Liu et al. | World-action models (WAMs) couple future world prediction with action generation to ground phys… | [📄 2612.46953](https://arxiv.org/abs/2612.46953) `cs.RO` |
 | 2026-12-28 | **DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics** | Tal Grutman, Tali Ilovitsh | Generative models exhibit limited performance in ultrasound imaging… | [📄 2612.44874](https://arxiv.org/abs/2612.44874) `eess.IV` |
 | 2026-12-28 | **Manipulable Visual Tokens for Multimodal Language Models** | Ziyue Zeng, Yiyan Wang et al. | A visual plan is useful only if a model can act on its own marks… | [📄 2612.44315](https://arxiv.org/abs/2612.44315) `cs.CV` |
 | 2026-12-21 | **Small Generative Models Learn Better in Latent Coordinates Shaped by Large Ones** | Shiyu Chen, Jinjia Zhou | A frozen visual tokenizer often serves generative models of different sizes… | [📄 2612.34467](https://arxiv.org/abs/2612.34467) `cs.CV` |

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:37:40Z",
+  "updated": "2026-12-30T08:11:58Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26510,7 +26510,7 @@
       "first_seen": "2026-12-21"
     },
     "2612.35768": {
-      "title": "Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+      "title": "Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
       "published": "2026-12-21",
       "url": "https://arxiv.org/abs/2612.35768",
       "categories": [
@@ -26761,6 +26761,149 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-25"
+    },
+    "2612.46560": {
+      "title": "Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46560",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46165": {
+      "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46165",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46953": {
+      "title": "ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46953",
+      "categories": [
+        "tokenizers"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-29"
+    },
+    "2612.47191": {
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47191",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46430": {
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46430",
+      "categories": [
+        "omni"
+      ],
+      "score": 11.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.45903": {
+      "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45903",
+      "categories": [
+        "omni"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46762": {
+      "title": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46762",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46057": {
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46057",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-29"
+    },
+    "2612.46294": {
+      "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46294",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.DC",
+      "first_seen": "2026-12-29"
+    },
+    "2612.45296": {
+      "title": "OMNIVIA Technical Report",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45296",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.SD",
+      "first_seen": "2026-12-28"
+    },
+    "2612.45514": {
+      "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45514",
+      "categories": [
+        "omni"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.45239": {
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45239",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-28"
+    },
+    "2612.45777": {
+      "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45777",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
     }
   }
 }

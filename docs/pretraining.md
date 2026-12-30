@@ -48,6 +48,7 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing** | Zhenzhong Cao, Chenyang Zhao et al. | Real-time dense simultaneous localization and mapping (SLAM) with open-vocabulary 3D instance u… | [📄 2612.45777](https://arxiv.org/abs/2612.45777) `cs.CV` |
 | 2026-12-26 | **Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation** | Liwen Wang, Xingbo Dong et al. | Test-time adaptation (TTA) methods for CLIP typically assume a \emph{closed-vocabulary} setting… | [📄 2612.42588](https://arxiv.org/abs/2612.42588) `cs.AI` |
 | 2026-12-25 | **Understanding Visual Representations for Attribute Alignment** | Ziwen Zhu, Zongwei Zhou | A model sees objects move in some examples and rotate in others… | [📄 2612.41613](https://arxiv.org/abs/2612.41613) `cs.CV` |
 | 2026-12-24 | **ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection** | Yu Fang, Pan Tao et al. | Pixel-level segmentation delineates rail-surface defects after frame-level screening to estimat… | [📄 2612.40333](https://arxiv.org/abs/2612.40333) `cs.CV` |
