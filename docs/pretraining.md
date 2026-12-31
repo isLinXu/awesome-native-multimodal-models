@@ -48,6 +48,9 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-30 | **Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models** | Daniel Shalam, Simon Korman | Few-shot classification with vision-language models is dominated by jointly trained encoder pai… | [📄 2612.48575](https://arxiv.org/abs/2612.48575) `cs.CV` |
+| 2026-12-30 | **See More from Less: Sample-Efficient Generative Feedback for Fine-Grained Visual Understanding** | Jiaxuan Zhang, Qianqian Xu et al. | Generative feedback can improve the fine-grained visual understanding of Contrastive Language-I… | [📄 2612.48067](https://arxiv.org/abs/2612.48067) `cs.CV` |
+| 2026-12-30 | **VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code** | Hongcheng Gao, Zelin Zheng et al. | Current approaches to reinforcing physical understanding in multimodal large language models (M… | [📄 2612.48731](https://arxiv.org/abs/2612.48731) 🤗 |
 | 2026-12-29 | **SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing** | Zhenzhong Cao, Chenyang Zhao et al. | Real-time dense simultaneous localization and mapping (SLAM) with open-vocabulary 3D instance u… | [📄 2612.45777](https://arxiv.org/abs/2612.45777) `cs.CV` |
 | 2026-12-26 | **Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation** | Liwen Wang, Xingbo Dong et al. | Test-time adaptation (TTA) methods for CLIP typically assume a \emph{closed-vocabulary} setting… | [📄 2612.42588](https://arxiv.org/abs/2612.42588) `cs.AI` |
 | 2026-12-25 | **Understanding Visual Representations for Attribute Alignment** | Ziwen Zhu, Zongwei Zhou | A model sees objects move in some examples and rotate in others… | [📄 2612.41613](https://arxiv.org/abs/2612.41613) `cs.CV` |

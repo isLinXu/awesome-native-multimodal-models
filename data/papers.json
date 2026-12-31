@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:11:58Z",
+  "updated": "2026-12-31T08:13:06Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -26904,6 +26904,116 @@
       "score": 3.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-29"
+    },
+    "2612.47735": {
+      "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47735",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47972": {
+      "title": "Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47972",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48212": {
+      "title": "Infographics as a Visual Language: Learning through Context and Reconstruction",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48212",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47273": {
+      "title": "View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47273",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-29"
+    },
+    "2612.48314": {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.47781": {
+      "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47781",
+      "categories": [
+        "omni"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-30"
+    },
+    "2606.31093": {
+      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+      "published": "2026-12-27",
+      "url": "https://arxiv.org/abs/2606.31093",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "",
+      "first_seen": "2026-12-27"
+    },
+    "2612.48575": {
+      "title": "Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48575",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48067": {
+      "title": "See More from Less: Sample-Efficient Generative Feedback for Fine-Grained Visual Understanding",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48067",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-30"
+    },
+    "2612.48731": {
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48731",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 3.0,
+      "primary_category": "",
+      "first_seen": "2026-12-30"
     }
   }
 }

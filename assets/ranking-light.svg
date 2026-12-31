@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-o</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+290</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+470</text>
 <text x="24" y="109" font-size="12" fill="#0F172A">vllm-project/vllm-omni</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="98" width="553.1" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+199</text>
+<rect x="264" y="98" width="344.7" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+201</text>
 <text x="24" y="139" font-size="12" fill="#0F172A">OpenBMB/CPM-o-Desktop</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="128" width="222.3" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+80</text>
-<text x="24" y="169" font-size="12" fill="#0F172A">yizhangagi/PITA</text>
+<rect x="264" y="128" width="205.8" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+120</text>
+<text x="24" y="169" font-size="12" fill="#0F172A">Andrea010725/Skydive-CoDriver</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="158" width="169.5" height="16" rx="5" fill="#FF6B6B"/>
+<rect x="264" y="158" width="104.6" height="16" rx="5" fill="#FAD7A0"/>
 <text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+61</text>
-<text x="24" y="199" font-size="12" fill="#0F172A">Andrea010725/Skydive-CoDriver</text>
+<text x="24" y="199" font-size="12" fill="#0F172A">verl-project/verl-omni</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="188" width="164.0" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+59</text>
-<text x="24" y="229" font-size="12" fill="#0F172A">verl-project/verl-omni</text>
+<rect x="264" y="188" width="99.5" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+58</text>
+<text x="24" y="229" font-size="12" fill="#0F172A">yizhangagi/PITA</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="218" width="139.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+50</text>
+<rect x="264" y="218" width="97.7" height="16" rx="5" fill="#FF6B6B"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+57</text>
 <text x="24" y="259" font-size="12" fill="#0F172A">dyfcalid/code-any-shape</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="248" width="108.4" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+39</text>
-<text x="24" y="289" font-size="12" fill="#0F172A">redai-studio/Relax</text>
+<rect x="264" y="248" width="53.2" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+31</text>
+<text x="24" y="289" font-size="12" fill="#0F172A">jingyaogong/minimind-o</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="278" width="83.4" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+30</text>
-<text x="24" y="319" font-size="12" fill="#0F172A">QwenLM/Qwen3-VL</text>
+<rect x="264" y="278" width="39.4" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+23</text>
+<text x="24" y="319" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-o-Demo</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="308" width="63.9" height="16" rx="5" fill="#FAD7A0"/>
+<rect x="264" y="308" width="39.4" height="16" rx="5" fill="#DDA0DD"/>
 <text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+23</text>
-<text x="24" y="349" font-size="12" fill="#0F172A">jingyaogong/minimind-o</text>
+<text x="24" y="349" font-size="12" fill="#0F172A">QwenLM/Qwen3-VL</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="338" width="55.6" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+20</text>
-<text x="24" y="379" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-o-Demo</text>
+<rect x="264" y="338" width="36.0" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+21</text>
+<text x="24" y="379" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-OCR</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="368" width="50.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+18</text>
-<text x="24" y="409" font-size="12" fill="#0F172A">OpenBMB/MiniCPM-OCR</text>
+<rect x="264" y="368" width="34.3" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+20</text>
+<text x="24" y="409" font-size="12" fill="#0F172A">redai-studio/Relax</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#E2E8F0" fill-opacity="0.5"/>
-<rect x="264" y="398" width="47.2" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+17</text>
+<rect x="264" y="398" width="30.9" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#0F172A">+18</text>
 </g>
 </svg>
