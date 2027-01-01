@@ -57,6 +57,7 @@ AR + Diffusion   Transfusion / Show-o / BAGEL / Show-o2
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation** | Haoyu Zheng, Jiaqi Zhu et al. | A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowi… | [📄 2612.50087](https://arxiv.org/abs/2612.50087) `cs.CV` |
 | 2026-12-30 | **SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference** | SingVL Team | While large multimodal models excel at open-ended generation and reasoning… | [📄 2612.47735](https://arxiv.org/abs/2612.47735) `cs.AI` |
 | 2026-12-30 | **Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation** | Jiayang Sun, Huaibo Huang et al. | Unified multimodal models can diagnose errors in their own generations… | [📄 2612.47972](https://arxiv.org/abs/2612.47972) `cs.CV` |
 | 2026-12-30 | **Infographics as a Visual Language: Learning through Context and Reconstruction** | Jinrui Yang, Xueqing Deng et al. | Advances in multimodal models have improved chart understanding and image generation… | [📄 2612.48212](https://arxiv.org/abs/2612.48212) `cs.CV` |

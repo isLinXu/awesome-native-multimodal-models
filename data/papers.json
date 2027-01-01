@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:13:06Z",
+  "updated": "2027-01-01T08:41:50Z",
   "papers": {
     "2103.00020": {
       "title": "CLIP",
@@ -27014,6 +27014,72 @@
       "score": 3.0,
       "primary_category": "",
       "first_seen": "2026-12-30"
+    },
+    "2612.50087": {
+      "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50087",
+      "categories": [
+        "unified-ug"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50992": {
+      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50992",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50494": {
+      "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50494",
+      "categories": [
+        "omni"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-31"
+    },
+    "2612.51085": {
+      "title": "Interaction Models: Foundations, Advances, and Opportunities",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51085",
+      "categories": [
+        "omni"
+      ],
+      "score": 5.0,
+      "primary_category": "eess.AS",
+      "first_seen": "2026-12-31"
+    },
+    "2612.51000": {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51000",
+      "categories": [
+        "omni"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-31"
+    },
+    "2612.50699": {
+      "title": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50699",
+      "categories": [
+        "pretraining"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-31"
     }
   }
 }

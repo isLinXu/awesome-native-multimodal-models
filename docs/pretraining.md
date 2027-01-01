@@ -48,6 +48,7 @@ LLaVA 一类模块化 MLLM **不是** native，但它们是对照基线和数据
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning** | Zixin Tong, Zhiqiang Gao et al. | Continual Visual Instruction Tuning (CVIT) aims to enable multimodal large language models to c… | [📄 2612.50699](https://arxiv.org/abs/2612.50699) `cs.CV` |
 | 2026-12-30 | **Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models** | Daniel Shalam, Simon Korman | Few-shot classification with vision-language models is dominated by jointly trained encoder pai… | [📄 2612.48575](https://arxiv.org/abs/2612.48575) `cs.CV` |
 | 2026-12-30 | **See More from Less: Sample-Efficient Generative Feedback for Fine-Grained Visual Understanding** | Jiaxuan Zhang, Qianqian Xu et al. | Generative feedback can improve the fine-grained visual understanding of Contrastive Language-I… | [📄 2612.48067](https://arxiv.org/abs/2612.48067) `cs.CV` |
 | 2026-12-30 | **VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code** | Hongcheng Gao, Zelin Zheng et al. | Current approaches to reinforcing physical understanding in multimodal large language models (M… | [📄 2612.48731](https://arxiv.org/abs/2612.48731) 🤗 |

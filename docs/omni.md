@@ -41,6 +41,10 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-31 | **OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning** | Haoran Luo, Shangyang Wu et al. | Omni-modal agents answer questions from text corpora, knowledge bases… | [📄 2612.50992](https://arxiv.org/abs/2612.50992) `cs.LG` |
+| 2026-12-31 | **DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models** | Caoyuan Ma, Zhimin Zhang et al. | OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a… | [📄 2612.50494](https://arxiv.org/abs/2612.50494) `cs.AI` |
+| 2026-12-31 | **Interaction Models: Foundations, Advances, and Opportunities** | Chengbin Liang, Borui Kang et al. | Real-time interaction requires models to continuously process incoming information and adapt th… | [📄 2612.51085](https://arxiv.org/abs/2612.51085) `eess.AS` |
+| 2026-12-31 | **SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents** | Haoran Luo, Yifan Zhu et al. | Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond i… | [📄 2612.51000](https://arxiv.org/abs/2612.51000) `cs.AI` |
 | 2026-12-30 | **Compiling Omni-Modality via Unified Programmatic Representation** | Yanlin Li, Hongzhan Lin et al. | Multimodal large language models are moving toward omni-modality… | [📄 2612.48314](https://arxiv.org/abs/2612.48314) `cs.CV` |
 | 2026-12-30 | **T-Audio: An Audio Large Language Model with Enhanced Tool Use** | Yilin Chen, Mingan Lin et al. | Despite recent advances in audio large language models… | [📄 2612.47781](https://arxiv.org/abs/2612.47781) `cs.CL` |
 | 2026-12-29 | **VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout** | Kuang Wang, Yunxin Li et al. | Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening… | [📄 2612.46430](https://arxiv.org/abs/2612.46430) `cs.CV` |
