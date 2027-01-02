@@ -7,50 +7,50 @@
 <text x="24" y="79" font-size="12" fill="#E6EDF3">OpenBMB/MiniCPM-o</text>
 <rect x="264" y="68" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
 <rect x="264" y="68" width="806.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+777</text>
-<text x="24" y="109" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
+<text x="1176" y="79" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+1,036</text>
+<text x="24" y="109" font-size="12" fill="#E6EDF3">OpenBMB/CPM-o-Desktop</text>
 <rect x="264" y="98" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="98" width="206.4" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+199</text>
-<text x="24" y="139" font-size="12" fill="#E6EDF3">OpenBMB/CPM-o-Desktop</text>
+<rect x="264" y="98" width="234.2" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="109" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+301</text>
+<text x="24" y="139" font-size="12" fill="#E6EDF3">vllm-project/vllm-omni</text>
 <rect x="264" y="128" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="128" width="138.0" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+133</text>
+<rect x="264" y="128" width="151.7" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="139" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+195</text>
 <text x="24" y="169" font-size="12" fill="#E6EDF3">yangzhanyu1994/CPM-DIVE</text>
 <rect x="264" y="158" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="158" width="102.7" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+99</text>
+<rect x="264" y="158" width="99.6" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="169" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+128</text>
 <text x="24" y="199" font-size="12" fill="#E6EDF3">Andrea010725/Skydive-CoDriver</text>
 <rect x="264" y="188" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="188" width="64.3" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+62</text>
-<text x="24" y="229" font-size="12" fill="#E6EDF3">yizhangagi/PITA</text>
+<rect x="264" y="188" width="52.1" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="199" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+67</text>
+<text x="24" y="229" font-size="12" fill="#E6EDF3">verl-project/verl-omni</text>
 <rect x="264" y="218" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="218" width="53.9" height="16" rx="5" fill="#FF6B6B"/>
-<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+52</text>
-<text x="24" y="259" font-size="12" fill="#E6EDF3">verl-project/verl-omni</text>
+<rect x="264" y="218" width="45.1" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="229" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+58</text>
+<text x="24" y="259" font-size="12" fill="#E6EDF3">yizhangagi/PITA</text>
 <rect x="264" y="248" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="248" width="50.8" height="16" rx="5" fill="#DDA0DD"/>
+<rect x="264" y="248" width="38.1" height="16" rx="5" fill="#FF6B6B"/>
 <text x="1176" y="259" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+49</text>
-<text x="24" y="289" font-size="12" fill="#E6EDF3">OpenBMB/MiniCPM-o-Demo</text>
+<text x="24" y="289" font-size="12" fill="#E6EDF3">OpenBMB/MiniCPM-OCR</text>
 <rect x="264" y="278" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="278" width="24.9" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+24</text>
-<text x="24" y="319" font-size="12" fill="#E6EDF3">dyfcalid/code-any-shape</text>
+<rect x="264" y="278" width="17.1" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="289" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+22</text>
+<text x="24" y="319" font-size="12" fill="#E6EDF3">OpenBMB/MiniCPM-o-Demo</text>
 <rect x="264" y="308" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="308" width="23.9" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+23</text>
-<text x="24" y="349" font-size="12" fill="#E6EDF3">QwenLM/Qwen3-VL</text>
+<rect x="264" y="308" width="17.1" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="319" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+22</text>
+<text x="24" y="349" font-size="12" fill="#E6EDF3">dyfcalid/code-any-shape</text>
 <rect x="264" y="338" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="338" width="22.8" height="16" rx="5" fill="#FAD7A0"/>
-<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+22</text>
-<text x="24" y="379" font-size="12" fill="#E6EDF3">OpenBMB/MiniCPM-OCR</text>
+<rect x="264" y="338" width="16.3" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="349" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+21</text>
+<text x="24" y="379" font-size="12" fill="#E6EDF3">jingyaogong/minimind-o</text>
 <rect x="264" y="368" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="368" width="21.8" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+21</text>
-<text x="24" y="409" font-size="12" fill="#E6EDF3">jingyaogong/minimind-o</text>
+<rect x="264" y="368" width="15.6" height="16" rx="5" fill="#DDA0DD"/>
+<text x="1176" y="379" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+20</text>
+<text x="24" y="409" font-size="12" fill="#E6EDF3">QwenLM/Qwen3-VL</text>
 <rect x="264" y="398" width="806" height="16" rx="5" fill="#30363D" fill-opacity="0.5"/>
-<rect x="264" y="398" width="20.7" height="16" rx="5" fill="#DDA0DD"/>
-<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+20</text>
+<rect x="264" y="398" width="14.8" height="16" rx="5" fill="#FAD7A0"/>
+<text x="1176" y="409" font-size="12" font-weight="600" text-anchor="end" fill="#E6EDF3">+19</text>
 </g>
 </svg>
